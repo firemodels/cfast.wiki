@@ -43,6 +43,8 @@ Corrected an error in the calculation of trace species filtering in mechanical v
 Updated the entire CFAST code to Fortran 2008.
 
 Completely revised verification test cases and added numerous additional validation cases to the test suite.  Automated the testing of model V&V consistent with the processes used for FDS.
+
+Completely new documentation now in LaTeX to facilitate editing and to automate document creation.
 	
 ##Version 6.2.0 (October 31, 2011)
 	
