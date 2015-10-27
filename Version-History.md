@@ -18,7 +18,7 @@ Vent flow now accounts for the buoyancy of gases flowing through a vent. Hotter 
 
 Calculation of heat transfer to user-specified targets can now include cylindrical targets in addition to plate targets (that use cartesian coordinates). Eliminated thermally thin targets and implicit calculation of target temperature. All targets are now thermally thick with an explicit solution scheme.
 
-Revised calculation of heat flux to targets to better calculate the view factors for the front and back of plate targets.
+Revised calculation of radiative heat flux to targets to better calculate the view factors for the front and back of plate targets.
 
 Corridor flow delay is no longer included in the model.  This could have a minor impact on the calculation of detector activation at large distances down a corridor.
 
