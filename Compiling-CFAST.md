@@ -3,7 +3,7 @@
 This page describes how to build CFAST using command line
 tools that come with the Intel Fortran compiler.
 
-  * Install (or update to the most recent revision) the CFAST SVN repository ([See this Wiki](AccessingSubversionRepository.md) for more details.)
+  * Install (or update to the most recent revision) the CFAST Git repository.
   * Install the Intel Fortran compiler.
   * Define the IFORT\_COMPILER environment variable to point to where your compiler resides. For example for the bash shell place the following line:
 ```
@@ -18,7 +18,7 @@ in your .tcsh start up file.  (Of course put in your own compiler location)
 
 # Building CFAST
 
-There is a general purpose makefile for CFAST compilation in the CFAST/SVN repository directory named CFAST. To compile CFAST for your particular OS, do the following:
+There is a general purpose makefile for CFAST compilation in the CFAST Git repository directory named CFAST. To compile CFAST for your particular OS, do the following:
 
   * Open a command shell and cd to the CFAST\intel\_win\_32 directory within the CFAST repository. If you are working under Linux or OSX, 32 or 64 bit, choose the appropriate directory.
   * Type make\_cfast.bat or make\_cfast.sh, depending on your OS.
