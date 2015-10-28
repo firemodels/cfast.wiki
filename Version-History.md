@@ -36,6 +36,8 @@ Smokeview was updated to version 6.3.1, consistent with current FDS release vers
 
 Fixed an error in the calculation of layer absorptivity where the calculation was using unburned hydrocarbon concentration rather than water concentration. Small changes in gas, wall, and target temperature can be expected.
 
+Fixed an error in the initialization of relative humidity for the outside.
+
 Fixed an error in wall and corner entrainment where radiation would go to infinity at the wall resulting in a crash for some test cases.
 
 Corrected an error loading certain files.  The first listed detector RTI and activation temperature was set to default values for detectors. For some input files, thermal properties of the first compartment could be reset to OFF in the GUI on reading the file.
