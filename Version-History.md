@@ -14,7 +14,7 @@ Ceiling jet temperature and velocity are now calculated using the Heskestad corr
 
 Vent flow now accounts for the buoyancy of gases flowing through a vent. Hotter gases flow to the upper layer of the destination compartment; Cooler gases flow tot he lower layer.  Little change in results is obsessed for nearly all test cases.
 
-Calculation of heat transfer to user-specified targets can now include cylindrical targets in addition to plate targets (that use cartesian coordinates). Eliminated thermally thin targets and implicit calculation of target temperature. All targets are now thermally thick with an explicit solution scheme.
+Eliminated thermally thin targets and implicit calculation of target temperature. All targets are now thermally thick with an explicit solution scheme.
 
 Revised calculation of radiative heat flux to targets to better calculate the view factors for the front and back of plate targets.
 
