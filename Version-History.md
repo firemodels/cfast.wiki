@@ -22,6 +22,8 @@ Revised calculation of radiative heat flux to targets to better calculate the vi
 
 Corridor flow delay is no longer included in the model.  This could have a minor impact on the calculation of detector activation at large distances down a corridor.
 
+Wind effects are no longer included in CFAST. The only effect included was an initialization of vent pressures for doors and windows. Impact on results is zero on inputs files that did not include a non-zero wind speed and small in ones that did.
+
 Simplified the calculation of convective heat transfer to be consistent with the calculations by FDS.  Small changes in target and wall temperatures can be expected.
 
 Changed calculation of point source radiation to be consistent for fires, walls, and targets. All now assume point source is located at 1/3 the flame height, consistent with empirical correlations.
@@ -36,7 +38,7 @@ Smokeview was updated to version 6.3.1, consistent with current FDS release vers
 
 Fixed an error in the calculation of layer absorptivity where the calculation was using unburned hydrocarbon concentration rather than water concentration. Small changes in gas, wall, and target temperature can be expected.
 
-Fixed an error in the initialization of relative humidity for the outside.
+Fixed an error in the initialization of relative humidity where the water content was not set for the outside.
 
 Fixed an error in wall and corner entrainment where radiation would go to infinity at the wall resulting in a crash for some test cases.
 
