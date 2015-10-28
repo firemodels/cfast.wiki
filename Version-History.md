@@ -1,6 +1,4 @@
-#Version History
-
-##Version 7.0.0 (October 31, 2015)
+#Version 7.0.0 (October 31, 2015)
 
 CFAST and Smokeview are now only available in 64-bit versions.  Some older PCs may not be able to run the new versions.
 
@@ -52,8 +50,7 @@ Completely revised verification test cases and added numerous additional validat
 
 Completely new documentation now in LaTeX to facilitate editing and to automate document creation.
 	
-##Version 6.2.0 (October 31, 2011)
-	
+#Version 6.2.0 (October 31, 2011)
         
 Added plume centerline temperature calculation from work of McCaffrey, Heskestad, and Evans. This is
 now used for the surrounding gas temperature for target calculations. Note that at this 
@@ -73,7 +70,7 @@ Added detailed discussion of CFAST's fire chemistry and target calculations to T
 User's Guide and Validation Guide for latest version.
 	
 
-##Version 6.1.1 (Febrary 4, 2009)
+#Version 6.1.1 (Febrary 4, 2009)
         
 Added a new species, labeled TS, to track flow through compartments. TS is a trace
 species produce during pyrolysis and is not affected by combustion. The assumption
@@ -122,7 +119,7 @@ mechanical ventilation fans in more than one compartment. Calculation was
 correct for fully-opened mechanical vents.
         
         
-##Version 6.0.10 (January 11, 2007)
+#Version 6.0.10 (January 11, 2007)
         
 Beginning with version 6.0.10, CFAST and CEdit were compiled with Visual Studio
 2005. This means that both new and existing users of earlier versions of the
@@ -163,7 +160,7 @@ line. Note that vertical heat transfer always assumes a fraction of one
 for the connection.
         
         
-##Version 6.0.9 (May 15, 2006)
+#Version 6.0.9 (May 15, 2006)
 
 Corrected error in CFAST where ignition time of a fire was off by 1 s when 
 specified ignition time was t = 0 s.
@@ -180,7 +177,7 @@ default rather thankg/kg (dimensionless). This would lead to incorrect
 species yields for simulations with user selected units other than kg for mass 
 and s for time.
 		
-##Version 6.0.8 (February 28, 2006)
+#Version 6.0.8 (February 28, 2006)
 
 Corrected errors in the calculation of unburned fuel that caused the 
 fuel not to burn in compartments remote from the fire room. Ignition 
@@ -197,7 +194,7 @@ files can be moved to the new data directory created during installation of the
 software.
 
 		
-##Version 6.0.7 (February 1, 2006)
+#Version 6.0.7 (February 1, 2006)
 		
 Corrected an error in the horizontal flow routine that prevented printout of 
 vent flow values for some vents
@@ -207,7 +204,7 @@ assigned a default value of 0 rather than the CFAST assumed value of -1.
 This caused erroneous calculation of corridor flows allowing excessive 
 temperatures in hallways to be calculated.
 		
-##Version 6.0.5 (October 1, 2005)
+#Version 6.0.5 (October 1, 2005)
 		
 Add target normal calculation to cedit, and extend object plotting in GUI to all 
 object variables. Add error checking for objects and detectors placed outside 
@@ -236,7 +233,7 @@ does this calculation, with a warning at 2 MW/m3, and a stop with the error
 code 221 at 4 MW/m3. The minimum object volume is now 1.0x10-6 m3.
 
 		
-##Version 6.0.1 (June 1, 2005)
+#Version 6.0.1 (June 1, 2005)
 		
 Initial release of version 6 of CFAST, including a Windows version of the CEdit 
 graphical user interface. Fires are now treated as objects, which can be placed 
