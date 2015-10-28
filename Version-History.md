@@ -338,8 +338,10 @@ Added object specification (heat loss, ...), a more robust ODE solver (DASSL), r
 Added multiple fires, history file compression, extended memory, vertical flow, multiwall radiation model, distributed mechanical ventilation ducts, ceiling jet and 3D positioning of fires. The number of compartments was increased to 15.
 ##CFAST Version 1.0 (May 1, 1990)
 
+#FAST Version 18
+
 An amalgam of FAST 18.5 and CCFM -- functionally equivalent to FAST but more modular like CCFM.
-#FAST version 18.5 (May 1, 1990)
+##FAST version 18.5 (May 1, 1990)
 
 HAZARD version 1.1
 ##FAST version 18.3 (July 1988)
