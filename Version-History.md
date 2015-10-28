@@ -26,19 +26,19 @@ Simplified the calculation of convective heat transfer to be consistent with the
 
 Changed calculation of point source radiation to be consistent for fires, walls, and targets. All now assume point source is located at 1/3 the flame height, consistent with empirical correlations.
 
-Added the ability to specify compartment surfaces as adiabatic (indicating that no heat is lost by conduction through the surfaces).  While this is mainly of used in verifying the model, it does change the results for simulations where surfaces were specified as OFF since this also corrected a bug
-
-Smokeview updated to version 6.3.1, consistent with current FDS release version. This includes new vent flow visualization, slice files that can show 3-D temperature and velocity within compartments, and isosurfaces of constant temperature within compartments.
+Added the ability to specify compartment surfaces as adiabatic (indicating that no heat is lost by conduction through the surfaces).  While this is mainly of used in verifying the model, it does change the results for simulations where surfaces were specified as OFF since this also corrected a bug in the calculation of surface heat exchange for surfaces specified as OFF.
 
 Spreadsheet output has been enhanced to include additional details for door jet fires and target calculations. All species output is now in volume percent/fraction rather than PPM for some species.
 
-Changed default smoke detector characteristics in the GUI to a temperature rise of 10 C and RTI of 5, consistent with NUREG 1805.
+Changed default smoke detector characteristics in the GUI to a temperature rise of 10 C and RTI of 5, consistent with NRC NUREG 1805.
+
+Smokeview was updated to version 6.3.1, consistent with current FDS release version. This includes new vent flow visualization, slice files that can show 3-D temperature and velocity within compartments, and isosurfaces of constant temperature within compartments. Only visualization of door and window vent flows are included at the moment.  Visualization for floor/ceiling vents and mechanical vents will be included in a future release.
 
 Fixed an error in the calculation of layer absorptivity where the calculation was using unburned hydrocarbon concentration rather than water concentration. Small changes in gas, wall, and target temperature can be expected.
 
 Fixed an error in wall and corner entrainment where radiation would go to infinity at the wall resulting in a crash for some test cases.
 
-Corrected error loading files that contain detectors.  First detector RTI and activation temperature was getting changed due to overriding defaults for detectors.
+Corrected an error loading certain files.  The first listed detector RTI and activation temperature was set to default values for detectors. For some input files, thermal properties of the first compartment could be reset to OFF in the GUI on reading the file.
 
 Corrected an error in the calculation of trace species filtering in mechanical ventilation systems where the systems had fans flowing in both directions between a pair of compartments (two fans flowing in opposite directions).
 
