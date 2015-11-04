@@ -1,0 +1,51 @@
+#Version 7.0.0 (October 31, 2015)
+
+CFAST and Smokeview are now only available in 64-bit versions.  Some older PCs may not be able to run the new versions.
+
+New input file format that includes thermal properties and fire definition in the CFAST input file. Older input files may need to be re-created or at least have a careful review of the fire inputs since the fire inputs have changed significantly (see below) and species yields cannot be automatically update.
+
+Completely updated combustion chemistry routine to a simple combustion of a hydrocarbon fuel that can include carbon, hydrogen, oxygen, chlorine, and nitrogen.  The fuel is now a direct user input rather than implied by the ratios in earlier inputs.  CO, soot, and trace species yields are now input relative to fuel burned. This will require older input files to be manually edited since the actual fuel composition is not known in an earlier CFAST input file.
+
+Plume entrainment is now based on the Heskestad plume correlations to be consistent with other inputs for flame height and plume temperature.  Validation results are slightly closer to experimental results with the Heskestad plume than with the older McCaffrey plume correlation used in earlier versions of CFAST.
+
+Plume temperature and velocity are now calculated off the plume centerline.
+
+Ceiling jet temperature and velocity are now calculated using the Heskestad correlations from the SFPE Handbook. This provides a much simpler calculation than the correlations used in older versions of the model. Validation results are slightly closer to experimental results compared to earlier version of CFAST.  A new option for ceiling jet temperature and velocity in corridors is available.
+
+Vent flow now accounts for the buoyancy of gases flowing through a vent. Hotter gases flow to the upper layer of the destination compartment; Cooler gases flow tot he lower layer.  Little change in results is obsessed for nearly all test cases.
+
+Eliminated thermally thin targets and implicit calculation of target temperature. All targets are now thermally thick with an explicit solution scheme.
+
+Revised calculation of radiative heat flux to targets to better calculate the view factors for the front and back of plate targets.
+
+Corridor flow delay is no longer included in the model.  This could have a minor impact on the calculation of detector activation at large distances down a corridor.
+
+Wind effects are no longer included in CFAST. The only effect included was an initialization of vent pressures for doors and windows. Impact on results is zero on inputs files that did not include a non-zero wind speed and small in ones that did.
+
+Simplified the calculation of convective heat transfer to be consistent with the calculations by FDS.  Small changes in target and wall temperatures can be expected.
+
+Changed calculation of point source radiation to be consistent for fires, walls, and targets. All now assume point source is located at 1/3 the flame height, consistent with empirical correlations.
+
+Added the ability to specify compartment surfaces as adiabatic (indicating that no heat is lost by conduction through the surfaces).  While this is mainly of used in verifying the model, it does change the results for simulations where surfaces were specified as OFF since this also corrected a bug in the calculation of surface heat exchange for surfaces specified as OFF.
+
+Spreadsheet output has been enhanced to include additional details for door jet fires and target calculations. All species output is now in volume percent/fraction rather than PPM for some species.
+
+Changed default smoke detector characteristics in the GUI to a temperature rise of 10 C and RTI of 5, consistent with NRC NUREG 1805.
+
+Smokeview was updated to version 6.3.1, consistent with current FDS release version. This includes new vent flow visualization, slice files that can show 3-D temperature and velocity within compartments, and isosurfaces of constant temperature within compartments. Only visualization of door and window vent flows are included at the moment.  Visualization for floor/ceiling vents and mechanical vents will be included in a future release.
+
+Fixed an error in the calculation of layer absorptivity where the calculation was using unburned hydrocarbon concentration rather than water concentration. Small changes in gas, wall, and target temperature can be expected.
+
+Fixed an error in the initialization of relative humidity where the water content was not set for the outside.
+
+Fixed an error in wall and corner entrainment where radiation would go to infinity at the wall resulting in a crash for some test cases.
+
+Corrected an error loading certain files.  The first listed detector RTI and activation temperature was set to default values for detectors. For some input files, thermal properties of the first compartment could be reset to OFF in the GUI on reading the file.
+
+Corrected an error in the calculation of trace species filtering in mechanical ventilation systems where the systems had fans flowing in both directions between a pair of compartments (two fans flowing in opposite directions).
+
+Updated the entire CFAST code to Fortran 2008.
+
+Completely revised verification test cases and added numerous additional validation cases to the test suite.  Automated the testing of model V&V consistent with the processes used for FDS.
+
+Completely new documentation now in LaTeX to facilitate editing and to automate document creation.
