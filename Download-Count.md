@@ -1,0 +1,1 @@
+https://api.github.com/repos/firemodels/cfast/releases
