@@ -4,7 +4,7 @@ CFAST and Smokeview are now only available in 64-bit versions.  Some older PCs m
 
 New input file format that includes thermal properties and fire definition in the CFAST input file. Older input files may need to be re-created or at least have a careful review of the fire inputs since the fire inputs have changed significantly (see below) and species yields cannot be automatically update.
 
-Completely updated combustion chemistry routine to a simple combustion of a hydrocarbon fuel that can include carbon, hydrogen, oxygen, chlorine, and nitrogen.  The fuel is now a direct user input rather than implied by the ratios in earlier inputs.  CO, soot, and trace species yields are now input relative to fuel burned. This will require older input files to be manually edited since the actual fuel composition is not known in an earlier CFAST input file. Also, since CFAST no longer creates automatic targets, any fire that is intended to ignite by temperature or heat flux criteria will need to be updated to add a new target for the secondary fire. Secondary fires are now linked to a target and the conditions of that target (surface temperature or front face heat flux) is used to determine ignition.
+Completely updated combustion chemistry routine to a simple combustion of a hydrocarbon fuel that can include carbon, hydrogen, oxygen, chlorine, and nitrogen.  The fuel is now a direct user input rather than implied by the ratios in earlier inputs.  CO, soot, and trace species yields are now input relative to fuel burned. This will require older input files to be manually edited since the actual fuel composition is not known in an earlier CFAST input file. Also, since CFAST no longer creates automatic targets (see below), any fire that is intended to ignite by temperature or heat flux criteria will need to be updated to add a new target for the secondary fire. Secondary fires are now linked to a target and the conditions of that target (surface temperature or front face heat flux) is used to determine ignition.
 
 Plume entrainment is now based on the Heskestad plume correlations to be consistent with other inputs for flame height and plume temperature.  Validation results are slightly closer to experimental results with the Heskestad plume than with the older McCaffrey plume correlation used in earlier versions of CFAST.
 
@@ -14,7 +14,7 @@ Ceiling jet temperature and velocity are now calculated using the Heskestad corr
 
 Vent flow now accounts for the buoyancy of gases flowing through a vent. Hotter gases flow to the upper layer of the destination compartment; Cooler gases flow tot he lower layer.  Little change in results is obsessed for nearly all test cases.
 
-Eliminated thermally thin targets and implicit calculation of target temperature. All targets are now thermally thick with an explicit solution scheme.
+Eliminated thermally thin targets and implicit calculation of target temperature. All targets are now thermally thick with an explicit solution scheme. Eliminated automatically-created floor, ambient, and fire targets. All targets are now user-specified and calculated consistently. For fires, this means that secondary fires are ignited based on conditions (either surface temperature or front face heat flux) at a user-specified target.
 
 Revised calculation of radiative heat flux to targets to better calculate the view factors for the front and back of plate targets.
 
