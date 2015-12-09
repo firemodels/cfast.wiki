@@ -4,7 +4,7 @@ Bug fixes only in this release.
 
 Fixed bugs in the CEdit GUI where the vent offset was getting reset from user desired inputs (this only impacted visualization and did not change calculated results) and where the ignition criterion for secondary fires was reset to default values for certain scenarios and user mouse clicks.
 
-Fixed an error in the calculation of target temperatures where gas temperatures for targets very near a just-ignited secondary fire would reach unrealistic values.  These temperatures are now limited to the flame temperature. Fixed an error where spreadsheet output for fire heat flux was not reported correctly if an input file had more than 151 user-defined targets.
+Fixed an error in the calculation of target temperatures where gas temperatures for targets very near a just-ignited secondary fire would reach unrealistic values.  These temperatures are now limited to the flame temperature. Fixed an error where target spreadsheet output for fire heat flux was not reported correctly if an input file had more than 151 user-defined targets.
 
 Fixed several issues in the compilation and running of CFAST on Linux and OS X machines. All platforms, including Windows now use a "-" rather than "/" to indicate a command line option (for example, cfast standard.in /V ---> cfast standard.in -V).
 
