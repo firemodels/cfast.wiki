@@ -2,7 +2,7 @@
 
 Added the ability for detectors to activate based on the smoke obscuration in the layer where the detector is located. Added validation test results for these smoke-based detectors.
 
-Added visualization for vertical and mechanical vents into the zone model visualization in Smokeview. Smokeview version 6.36 is included with this release.
+Added visualization for vertical and mechanical vents into the zone model visualization in Smokeview. Smokeview version 6.3.6 is included with this release.
 
 Updated the headers in a spreadsheet file to improve consistency in all spreadsheet output files.  Added user-defined target names to printed and spreadsheet outputs. Added smoke obscuration at detector location to output. Added total mass output as a default output so the old –T option is not longer required.
 
