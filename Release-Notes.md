@@ -4,13 +4,13 @@ Added the ability for detectors to activate based on the smoke obscuration in th
 
 Added visualization for vertical and mechanical vents into the zone model visualization in Smokeview. Smokeview version 6.3.6 is included with this release.
 
-Updated the headers in a spreadsheet file to improve consistency in all spreadsheet output files.  Added user-defined target names to printed and spreadsheet outputs. Added smoke obscuration at detector location to output. Added total mass output as a default output so the old –T option is not longer required.
+Updated the column headers in a spreadsheet file to improve consistency in all spreadsheet output files.  Added user-defined target names to printed and spreadsheet outputs. Added smoke obscuration at detector location to output. Added total mass output as a default output so the old –T option is not longer required.
 
-Added analytical verification test of layer temperature and compartment pressure in a compartment with a fire.
+Fixed an error where CFAST would only report the internal temperature for plate targets at the center of target. Fixed an error where CFAST would fail with vertical flow vents where one layer was of minimal volume yet CFAST tried to take significant mass from that minimal layer. Fixed an error where CFAST would stop without an error message if one of the output files was open in another program. Fixed an error where sprinkler activation would cause a crash if there was only upper layer burning in the fire room. Fixed an error where CEdit would incorrectly flag an error for a mechanical vent near the ceiling of a compartment.
 
 Corrected an inconsistency between the code and documentation on the maximum number of fires that can be included in a single scenario and the maximum number of lines allowed in an input file.  Added discussion of the derivation of the model equations and their solution to the Technical Reference Guide. Revised the documentation to better describe target and surface heat flux calculations.
 
-Fixed an error where CFAST would only report the internal temperature for plate targets at the center of target. Fixed an error where CFAST would fail with vertical flow vents where one layer was of minimal volume yet CFAST tried to take significant mass from that minimal layer. Fixed an error where CFAST would stop without an error message if one of the output files was open in another program. Fixed an error where CEdit would incorrectly flag an error for a mechanical vent near the ceiling of a compartment. Fixed an error where sprinkler activation would cause a crash if there was only upper layer burning in the fire room.
+Added an analytical verification test of layer temperature and compartment pressure in a compartment with a fire.
 
 #Version 7.0.1 (December 9, 2015)
 
