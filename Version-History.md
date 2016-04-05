@@ -1,4 +1,4 @@
-#Version 7.0.0 (October 31, 2015)
+#Version 7
 
 See the [release notes](https://github.com/firemodels/cfast/wiki/Release-Notes) for version 7.
 
