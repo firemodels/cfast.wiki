@@ -1,6 +1,6 @@
 #Version 7.1.0 (April 5, 2016)
 
-Added the ability for detectors to activate based on the smoke obscuration in the layer where the detector is located. Added validation test results for these smoke-based detectors.
+Added the ability for detectors to activate based on the smoke obscuration in the layer where the detector is located (previously smoke detectors were simulated as a heat detector with a small temperature rise at activation; this is still included in the model). Added validation test results for these smoke-based detectors.
 
 Added visualization for vertical and mechanical vents into the zone model visualization in Smokeview. Smokeview version 6.3.6 is included with this release.
 
