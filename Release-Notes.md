@@ -4,7 +4,7 @@ Added the ability for detectors to activate based on the smoke obscuration in th
 
 Added visualization for vertical and mechanical vents into the zone model visualization in Smokeview. Smokeview version 6.3.6 is included with this release.
 
-Updated the column headers in a spreadsheet file to improve consistency in all spreadsheet output files.  Added user-defined target names to printed and spreadsheet outputs. Added smoke obscuration at detector location to output. Added total mass output as a default output so the old –T option is not longer required.
+Updated the column headers in a spreadsheet file to improve consistency in all spreadsheet output files.  Added user-defined target names to printed and spreadsheet outputs. Added smoke obscuration at the detector location to output. Added total mass output as a default output so the old –T option is not longer required.
 
 Fixed an error where CFAST would only report the internal temperature for plate targets at the center of target. Fixed an error where CFAST would fail with vertical flow vents where one layer was of minimal volume yet CFAST tried to take significant mass from that minimal layer. Fixed an error where CFAST would stop without an error message if one of the output files was open in another program. Fixed an error where sprinkler activation would cause a crash if there was only upper layer burning in the fire room. Fixed an error where CEdit would incorrectly flag an error for a mechanical vent near the ceiling of a compartment.
 
