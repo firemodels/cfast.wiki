@@ -8,7 +8,7 @@ Updated the column headers in a spreadsheet file to improve consistency in all s
 
 Fixed an error where CFAST would only report the internal temperature for plate targets at the center of target. Fixed an error where CFAST would fail with vertical flow vents where one layer was of minimal volume yet CFAST tried to take significant mass from that minimal layer. Fixed an error where CFAST would stop without an error message if one of the output files was open in another program. Fixed an error where sprinkler activation would cause a crash if there was only upper layer burning in the fire room. Fixed an error where CEdit would incorrectly flag an error for a mechanical vent near the ceiling of a compartment.
 
-Corrected an inconsistency between the code and documentation on the maximum number of fires that can be included in a single scenario and the maximum number of lines allowed in an input file.  Added discussion of the derivation of the model equations and their solution to the Technical Reference Guide. Revised the documentation to better describe target and surface heat flux calculations.
+Corrected an inconsistency between the code and documentation on the maximum number of fires that can be included in a single scenario and the maximum number of lines allowed in an input file.  Added discussion of the derivation of the model equations and their solution to the Technical Reference Guide. Revised the documentation to better describe target and surface heat flux calculations. Added labels to CFAST plots in guides that specify the repository version of the model used to create the data for each plot.
 
 Added an analytical verification test of layer temperature and compartment pressure in a compartment with a fire.
 
