@@ -2,7 +2,7 @@
 
 Bug fixes only in this release.
 
-Fixed a bug in the GUI where the CFAST inputs for horizontal heat transfer (the HHEAT command) were not generated correctly by CEdit. This is a rarely-used option and only impacts scenarios with highly-conductive wall materials. It's important to note that to make horizontal heat transfer work properly, you need to have an input for each connected compartment. For example, if 25% of the wall surface of room 1 is connected to 25% of the wall surface of room 2, you need to specify a heat transfer connection for room 1-->2 AND one for room 2-->1.  See Issue #425 for additional discussion.
+Fixed a bug in the GUI where the CFAST inputs for horizontal heat transfer (the HHEAT command) were not generated correctly by CEdit. This is a rarely-used option and only impacts scenarios with highly-conductive wall materials. It's important to note that to make horizontal heat transfer work properly, you need to have an input for each connected compartment. For example, if 25% of the wall surface of room 1 is connected to 25% of the wall surface of room 2, you need to specify a heat transfer connection for room 1-->2 AND one for room 2-->1.  See [Issue #425](../issues/425) for additional discussion.
 
 Fixed an error in the GUI where a CFAST input file created outside of the GUI with negative inputs for the compartment position would be reset to zero without notifying the user. This does not impact input files created with the GUI CEdit.
 
