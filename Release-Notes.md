@@ -1,3 +1,13 @@
+#Version 7.1.1 (April 21, 2016)
+
+Bug fixes only in this release.
+
+Fixed a bug in the GUI where the CFAST inputs for horizontal heat transfer (the HHEAT command) were not generated correctly by CEdit. This is a rarely-used option and only impacts scenarios with highly-conductive wall materials. It's important to note that to make horizontal heat transfer work properly, you need to have an input for each connected compartment. For example, if 25% of the wall surface of room 1 is connected to 25% of the wall surface of room 2, you need to specify a heat transfer connection for room 1 AND one for room 2.  See Issue #425 for additional discussion.
+
+Fixed an error in the GUI where a CFAST input file created outside of the GUI with negative inputs for the compartment position would be reset to zero without notifying the user. This does not impact input files created with the GUI CEdit.
+
+Fixed an error in the GUI where incorrect values for vent offsets and fire position could be calculated by the GUI. This should not impact CFAST runs of impacted input files since CFAST would flag these previously incorrectly calculated values as incorrect.
+
 #Version 7.1.0 (April 5, 2016)
 
 Added the ability for detectors to activate based on the smoke obscuration in the layer where the detector is located (previously smoke detectors were simulated as a heat detector with a small temperature rise at activation; this is still included in the model). Added validation test results for these smoke-based detectors.
