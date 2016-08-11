@@ -1,3 +1,17 @@
+#Version 7.1.2 (August 11, 2016)
+
+Bug fixes only in this release.
+
+Corrected spreadsheet header information for smoke obscuration so that units are properly listed as 1/m.
+
+Corrected incident flux used to judge fire ignition for secondary fires to be consistent with printed output values (emissivity was not included). Since emissivity is typically near unity, this should change calculated ignition times for secondary fires by only a few seconds at most. Added incident heat flux to printed and spreadsheet output.
+
+Fixed visualization of mechanical ventilation in Smokeview for rooms that were not square. Length and depth position (only for visualization) were swapped. No change in calculated output.
+
+Corrected species units in User’s Guide to be consistent with those now used in CFAST. All species are output as molar (volume) percent.
+
+Fixed error in vertical flow routine that mixed up volume and mass flows. Since gas density is typically near unity, overall results for full V&V suite change by less than 0.5 %.
+
 #Version 7.1.1 (April 21, 2016)
 
 Bug fixes only in this release.
