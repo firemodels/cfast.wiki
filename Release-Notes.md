@@ -1,15 +1,20 @@
 #Version 7.2.0 (November 1, 2016)
 
 Added ability to include multiple ceiling/floor vents between compartment pairs.
+
 Added ability to change the opening fraction for any vent as a function of time.
+
 Added ability to change the vent opening fraction for any vent based on temperature or heat flux.
+
 Added ability to place all vents at user-specified locations for visualization.
+
 Added spreadsheet output for species mass in layers.
+
 Added more complete output describing vent geometry in printed output file.
 
 Corrected reporting of fire ignition and detector activation when multiple activations occur during a single time step.
 
-Corrected handling of discontinuities in vent flow to eliminate numerical failures in V&V cases with into layer volumes and when layer interfaces are near vent boundaries. Fix for Issue #491.
+Corrected handling of discontinuities in vent flow to eliminate numerical failures in V&V cases with into layer volumes and when layer interfaces are near vent boundaries. Fix for Issue #491 and likely numerous program crashes over the history of CFAST.
 
 Corrected handling of pressure difference for mechanical ventilation so pressure is correctly calculated at height of vent. Previously, pressure difference was calculated at compartment floor height. Entirely new mechanical ventilation calculation internally that's more consistent with other vent calculations.
 
