@@ -6,7 +6,7 @@ Added ability to change the opening fraction for any vent as a function of time.
 
 Added ability to change the vent opening fraction for any vent based on temperature or heat flux.
 
-Added ability to place all vents at user-specified locations for visualization.
+Added ability to place all vents at user-specified locations for visualization. Smokeview version 6.4.2 is included with this release.
 
 Added spreadsheet output for species mass in layers.
 
