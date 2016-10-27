@@ -1,8 +1,8 @@
 #Version 7.2.0 (November 1, 2016)
 
-Added ability to include multiple ceiling/floor vents between compartment pairs.
+Added ability to include multiple ceiling/floor vents between compartment pairs. Previously, only one connection between compartment pairs was allowed.
 
-Added ability to change the opening fraction for any vent as a function of time.
+Added ability to change the opening fraction for any vent as a function of time. Previously only a single change was allowed.
 
 Added ability to change the vent opening fraction for any vent based on temperature or heat flux.
 
