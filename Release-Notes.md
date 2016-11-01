@@ -18,6 +18,8 @@ Corrected handling of discontinuities in vent flow to eliminate numerical failur
 
 Corrected handling of pressure difference for mechanical ventilation so pressure is correctly calculated at height of vent. Previously, pressure difference was calculated at compartment floor height. Entirely new mechanical ventilation calculation internally that's more consistent with other vent calculations.
 
+Fixed an issue where CFAST would fail if the input file contained more than 10000 blank lines.
+
 #Version 7.1.2 (August 11, 2016)
 
 Bug fixes only in this release.
