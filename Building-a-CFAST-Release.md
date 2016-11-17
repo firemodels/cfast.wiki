@@ -21,19 +21,19 @@ In a second folder at the Extras level, an installed smokeview must exists (i.e.
 
 Although the bundling scripts create an official CEdit release, the script depends on an existing CEdit compile via Visual Studio. Thus, the first step to create an install package is to building CEdit from within Visual Studio.  Visual Studio configuration files for CFAST are already in the repo at firemodels/cfast/Utilities/Visual_Studio. Two scripts allow you to place these files in the correct locations for each program (Create_vs_config.bat) or to save your existing set if you need to update the repo with new configuration files (Backup_vs_config.bat).  All of these assume the following Visual Studio related software installed:
 
-Visual Studio 2015 Community Edition
-Intel Visual Fortan XE 2017 (though earlier versions should work too)
-ComponentOne Winforms tools for Visual Studio
+    Visual Studio 2015 Community Edition
+    Intel Visual Fortan XE 2017 (though earlier versions should work too)
+    ComponentOne Winforms tools for Visual Studio
 
 ## Create Software, Documentation, and Graphics with cfastbot
 
 Run cfastbot (firemodels/bots/Cfastbot) with the following options to create official release files
 
-run_cfastbot -installed -official
+    run_cfastbot -installed -official
 
 Cfastbot depends on matlab to create graphics for the documentation.  If matlab is not available, compiled matlab scripts are available. These should be placed in a location in your path and the -nomatlab option should be added to the run_cfastbot command as
 
-run_cfastbot -installed -nomatlab -official
+    run_cfastbot -installed -nomatlab -official
 
 ## Creating Bundle
 
