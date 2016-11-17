@@ -2,18 +2,18 @@
 
 Scripts for creating up a CFAST release bundle depends on a number of files outside the repository.  These should all be in a folder labeled "Extras" at the same level as the CFAST repo, i.e., firemodels/Extras.  In this folder should be two folders, one labeled bin that contains the following files that need to be in the CFAST bin directory (i.e., firemodels/cfast/Utilities/for_bundle/Bin) to create an install package:
 
-3_panel_workstation.o
-bunkbed.o
-burner.o
-curtains.o
-kiosk.o
-mattress_and_boxspring.o
-NPlot.dll
-sofa.o
-tv_set.o
-upholstered_chair.o
-wardrobe.o
-wood_wall.o
+    3_panel_workstation.o
+    bunkbed.o
+    burner.o
+    curtains.o
+    kiosk.o
+    mattress_and_boxspring.o
+    NPlot.dll
+    sofa.o
+    tv_set.o
+    upholstered_chair.o
+    wardrobe.o
+    wood_wall.o
 
 In a second folder at the Extras level, an installed smokeview must exists (i.e., in firemodels/Extras/SMV6).
 
