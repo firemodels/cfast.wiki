@@ -24,6 +24,9 @@ Although the bundling scripts create an official CEdit release, the script depen
     Visual Studio 2015 Community Edition
     Intel Visual Fortan XE 2017 (though earlier versions should work too)
     ComponentOne Winforms tools for Visual Studio
+    NPLot
+
+Winforms is used for the various spreadsheets in the GUI, the file viewers, and automatic resizing of controls in the GUI. It's available at http://www.componentone.com/Studio/Platform/WinForms. NPlot is used to create the graphs on the various fire input screens. It's available at http://netcontrols.org/nplot/wiki/.
 
 ## Create Software, Documentation, and Graphics with cfastbot
 
