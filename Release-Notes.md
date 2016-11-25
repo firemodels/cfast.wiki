@@ -1,4 +1,4 @@
-#Version 7.2.0 (November 1, 2016)
+#Version 7.2.0 (November 25, 2016)
 
 Added ability to include multiple ceiling/floor vents between compartment pairs. Previously, only one connection between compartment pairs was allowed.
 
@@ -11,6 +11,8 @@ Added ability to place all vents at user-specified locations for visualization. 
 Added spreadsheet output for species mass in layers.
 
 Added more complete output describing vent geometry in printed output file.
+
+Corrected variable dimensioning in Smokeview spreadsheet routine for large simulations.
 
 Corrected reporting of fire ignition and detector activation when multiple activations occur during a single time step.
 
