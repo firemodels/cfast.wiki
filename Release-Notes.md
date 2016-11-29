@@ -1,3 +1,9 @@
+#Version 7.2.1 (November 30, 2016)
+
+Bug fix only in this release.
+
+Corrected error that prevented placement of detectors in simulations with many compartments.
+
 #Version 7.2.0 (November 25, 2016)
 
 Added ability to include multiple ceiling/floor vents between compartment pairs. Previously, only one connection between compartment pairs was allowed.
