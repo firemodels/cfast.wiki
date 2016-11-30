@@ -2,7 +2,7 @@
 
 Bug fix only in this release.
 
-Corrected error that prevented placement of detectors in simulations with many compartments.
+Corrected error that caused CFAST to stop with an error message with detectors in simulations with many compartments.
 
 #Version 7.2.0 (November 25, 2016)
 
