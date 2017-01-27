@@ -23,3 +23,7 @@ CFAST uses Heskestad's correlations of plume temperature, velocity and entrainme
 
 Much of the experimental work on ceiling jets was performed under relatively large, open, unconfined ceilings. However, in real fires ceiling jets are usually bordered below by the upper gas layer. CFAST uses the empirical correlation of Alpert and Heskestad, with a modification to account for (1) the upper gas layer, and (2) the centerline plume temperature. These modifications have not been extensively validated in isolation. In other words, CFAST has been compared with full-scale room fire experiments, but it is difficult to assess the validity of the modifications of the ceiling jet correlation based on the overall comparison of hot gas layer temperature. See the CFAST Technical Reference Guide, section "Ceiling Jet".
 
+### Fire Suppression
+
+There is a simple empirical suppression model implemented in CFAST based on the work of Madrzykowski and Evans (CFAST Tech Guide, section "Fire Suppression"). This model is based on a small number of experiments and its applicability to a wide variety of fuels is questionable. A good research project would be to either more rigorously validate this model, or suggest its removal. We have kept this model in CFAST in the hopes that it can be extended to a wider variety of fuels. If it cannot, it should be removed.
+
