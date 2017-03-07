@@ -28,7 +28,7 @@ sed.exe
 tail.exe
 wc.exe
 ```
-To install Unix commands for Windows go [here](https://www.cygwin.com).
+To install Unix commands for Windows go [here](http://gnuwin32.sourceforge.net).
 
 #### Create a GitHub account
 If you do not already have one, create a [GitHub](https://github.com/) account.
