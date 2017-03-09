@@ -90,7 +90,7 @@ If you see "upstream" repos in addition to origin, then you need to remove them.
 
 Add tracking for firemodels/cfast.  Here we will go ahead and name our "upstream" repo "firemodels".
 ```
-> git remote add firemodels git://github.com/firemodels/fds.git
+> git remote add firemodels git://github.com/firemodels/cfast.git
 > git fetch firemodels
 remote: Counting objects: 6, done.
 remote: Compressing objects: 100% (2/2), done.
