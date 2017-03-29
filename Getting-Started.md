@@ -57,13 +57,14 @@ Therefore, we recommend you create a directory to put all your forked repositori
 To clone the repo, open a terminal and cd to FireModels_fork. In Windows, I find the Git Command Prompt, created by the Git for Windows install to work best.  In the command window type the following:
 
 ```
-> git clone https://github.com/firemodels/bot.git bot
+> git clone https://github.com/<yourusername>/bot.git bot
 ...
 > cd bot\Scripts
 ...
 setup_repos.bat
 ...
 ```
+Where <yourusername> is your GitHub user name.
 
 Now, let's see what you've got.  Change directories into your repository directory and list your local branches.
 ```
