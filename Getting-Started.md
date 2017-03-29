@@ -61,10 +61,10 @@ To clone the repo, open a terminal and cd to FireModels_fork. In Windows, I find
 ...
 > cd bot\Scripts
 ...
-setup_repos.bat
+setup_repos.bat -c
 ...
 ```
-Where "yourusername" is your GitHub user name.
+Where "yourusername" is your GitHub user name. The "-c" options clones only the repos required for CFAST.
 
 Now, let's see what you've got.  Change directories into your repository directory and list your local branches.
 ```
