@@ -74,41 +74,22 @@ Now, let's see what you've got.  Change directories into your repository directo
 ```
 What this tells you is that your local fds repo has one branch "master" and that this is the branch you are currently on (*).
 
-Now the confusing bit: how does your local master branch stay up-to-date with the firemodels/cfast master branch?  We have to do one more thing: add an upstream tracking branch to pull from.
-
+Now the confusing bit: how does your local master branch stay up-to-date with the firemodels/cfast master branch?  
 ### Staying up-to-date with the central repo
 
-First, check your remote state. You should see no "upstream" repositories.  The only remote repo you should see is origin.
+First, check your remote state. You should see no "upstream" repositories.  The only remote repos you should see are firemodels and origin.
 ```
 > git remote -v
-origin	https:github.com:username/cfast.git (fetch)
-origin	https:github.com:usernamecfast.git (push)
+firemodels      https://github.com/firemodels/cfast.git (fetch)
+firemodels      DISABLE (push)
+origin  https://github.com/rpeacoc/cfast.git (fetch)
+origin  https://github.com/rpeacoc/cfast.git (push)
+
 ```
 If you see "upstream" repos in addition to origin, then you need to remove them.
 ```
 > git remote rm <repo-name>
 ```
-
-Add tracking for firemodels/cfast.  Here we will go ahead and name our "upstream" repo "firemodels".
-```
-> git remote add firemodels git://github.com/firemodels/cfast.git
-> git fetch firemodels
-remote: Counting objects: 6, done.
-remote: Compressing objects: 100% (2/2), done.
-remote: Total 6 (delta 4), reused 5 (delta 3), pack-reused 0
-Unpacking objects: 100% (6/6), done.
-From git://github.com/firemodels/cfast
- * [new branch]      master -> firemodels/master
-```
-
-```
-$ git remote -v
-firemodels	git://github.com/firemodels/cfast.git (fetch)
-firemodels	git://github.com/firemodels/cfast.git (push)
-origin	git@github.com:rmcdermo/cfast.git (fetch)
-origin	git@github.com:rmcdermo/cfast.git (push)
-```
-
 Now look at your branches.
 ```
 > git branch -a
