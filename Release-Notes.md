@@ -1,10 +1,10 @@
-#Version 7.2.1 (November 30, 2016)
+# Version 7.2.1 (November 30, 2016)
 
 Bug fix only in this release.
 
 Corrected error that caused CFAST to stop with an error message with detectors in simulations with many compartments.
 
-#Version 7.2.0 (November 25, 2016)
+# Version 7.2.0 (November 25, 2016)
 
 Added ability to include multiple ceiling/floor vents between compartment pairs. Previously, only one connection between compartment pairs was allowed.
 
@@ -28,7 +28,7 @@ Corrected handling of pressure difference for mechanical ventilation so pressure
 
 Fixed an issue where CFAST would fail if the input file contained more than 10000 blank lines.
 
-#Version 7.1.2 (August 11, 2016)
+# Version 7.1.2 (August 11, 2016)
 
 Bug fixes only in this release.
 
@@ -42,7 +42,7 @@ Corrected species units in User’s Guide to be consistent with those now used i
 
 Fixed error in vertical flow routine that mixed up volume and mass flows. Since gas density is typically near unity, overall results for full V&V suite change by less than 0.5 %.
 
-#Version 7.1.1 (April 21, 2016)
+# Version 7.1.1 (April 21, 2016)
 
 Bug fixes only in this release.
 
@@ -52,7 +52,7 @@ Fixed an error in the GUI where a CFAST input file created outside of the GUI wi
 
 Fixed an error in the GUI where incorrect values for vent offsets and fire position could be calculated by the GUI. This should not impact CFAST runs of impacted input files since CFAST would flag these previously incorrectly calculated values as incorrect.
 
-#Version 7.1.0 (April 5, 2016)
+# Version 7.1.0 (April 5, 2016)
 
 Added the ability for detectors to activate based on the smoke obscuration in the layer where the detector is located (previously smoke detectors were simulated as a heat detector with a small temperature rise at activation; this is still included in the model). Added validation test results for these smoke-based detectors.
 
@@ -66,7 +66,7 @@ Corrected an inconsistency between the code and documentation on the maximum num
 
 Added an analytical verification test of layer temperature and compartment pressure in a compartment with a fire.
 
-#Version 7.0.1 (December 9, 2015)
+# Version 7.0.1 (December 9, 2015)
 
 Bug fixes only in this release.
 
