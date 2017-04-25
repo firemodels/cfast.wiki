@@ -1,3 +1,19 @@
+# Version 7.2.2 (Release TBA)
+
+Bug fix only in this release.
+
+Added input checks in CFAST to ensure vents specifications were correct.
+
+Corrected reading of very old style vertical vents in CEdit.
+
+Corrected display of units for thermal conductivity.
+
+Fixed display of spreadsheet outputs to make them more consistent. Removed trailing comma in spreadsheet output files.
+
+Corrected an error in CFAST that would cause test cases to fail if they had more than 100 vents in a single simulation.
+
+Corrected ceiling jet heat transfer algorithm to ensure empirical correlation is used within stated limits.
+
 # Version 7.2.1 (November 30, 2016)
 
 Bug fix only in this release.
