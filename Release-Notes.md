@@ -1,6 +1,6 @@
 # Version 7.2.2 (May 23, 2017)
 
-Bug fix only in this release.
+Bug fixes only in this release.
 
 Added input checks in CFAST to ensure vents specifications were correct.
 
