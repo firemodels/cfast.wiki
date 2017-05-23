@@ -1,4 +1,4 @@
-# Version 7.2.2 (Release TBA)
+# Version 7.2.2 (May 23, 2017)
 
 Bug fix only in this release.
 
