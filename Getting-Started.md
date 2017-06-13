@@ -12,7 +12,7 @@ Mac and Linux users will likely already have Git installed.  To confirm this, op
 $ git --version
 git version 2.4.0
 ```
-To install Git for Windows go [here](https://git-scm.com/download/win).
+To install Git for Windows go [here](https://git-scm.com/download/win). Typically, running git commands from the Git Command Prompt, installed as part of the Git for Windows package work best since the two-factor authorization we use with Github is more difficult to set up in the regular Windows Command Prompt.
 
 #### Install Unix Command line tools on your local machine (Windows only)
 In this wiki, I assume you'll be setting your repos up on a Windows machine.  The CFAST scripts depend on a number of Unix commands.  You'll need to install software for (at least) the following Unix commands on your machine:
