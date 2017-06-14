@@ -52,9 +52,9 @@ Note that if you decide to use the SSH clone, you need to have an SSH key enable
 
 **IMPORTANT: Repo names cannot be changed because many relative paths are hardwired into the scripts in the project.** 
 
-Therefore, we recommend you create a directory to put all your forked repositories.  Below I will assume you have created a folder called "FireModels_fork" to hold all the Fire Models repos.
+Therefore, we recommend you create a directory to put all your forked repositories.  Below I will assume you have created a folder called "firemodels" to hold all the Fire Models repos.
 
-To clone the repo, open a terminal and cd to FireModels_fork. In Windows, I find the Git Command Prompt, created by the Git for Windows install to work best.  In the command window type the following:
+To clone the repo, open a terminal and cd to firemodels. In Windows, I find the Git Command Prompt, created by the Git for Windows install to work best.  In the command window type the following:
 
 ```
 > git clone https://github.com/yourusername/bot.git bot
