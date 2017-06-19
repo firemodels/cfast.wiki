@@ -1,4 +1,4 @@
-This is a summary of how to run the CFAST Validation Suite. The Suite consists of simulations of a variety of experiments. These cases are run and processed with each minor release of CFAST.
+This is a summary of how to run and process the CFAST validation cases, which consist of comparisons of CFAST with full-scale fire experiments. These cases are run and processed with each minor release of CFAST.
 
 Note that if all you want to do is compile the CFAST Validation Guide, make sure you have all the software except the Fortran compiler, check out the CFAST Repository from GitHub, and skip to the last step, "Compiling the CFAST Validation Guide."
 
@@ -24,7 +24,7 @@ The CFAST executable used for running the validation cases is located in `cfast/
 
 ## Organization
 
-Each subfolder under the Validation folder of the Repository represents an experimental test series. Within each folder, you will find a folder called `Experimental_Data` and a number of CFAST input files, one for each validation case.  For some data sets, there are a sufficient number of cases that each case is located in a folder of its own. However, it is preferred that you keep all the input files in the same folder.
+Each sub-folder under the Validation folder of the Repository represents an experimental test series. Within each folder, you will find a folder called `Experimental_Data` and a number of CFAST input files, one for each validation case.  For some data sets, there are a sufficient number of cases that each case is located in a folder of its own. However, it is preferred that you keep all the CFAST input files in the same folder.
 
 ## Running the Cases
 
