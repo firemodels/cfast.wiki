@@ -40,4 +40,22 @@ This will clean and update your repo.  If you don't want to do this then just ty
 run_cfastbot
 ```
 
-### Running CFASTbot under Linux or OSX (the mac)
+### Running CFASTbot under Linux or OSX (the Mac)
+
+* cd bot/Cfastbot
+
+  To see usage info on the cfastbot script type: `run_cfastbot -h`
+
+* Running Cfastbot
+
+The typical way to run cfastbot is to type
+
+```
+run_cfastbot -c -u
+```
+
+This will clean and update your repo.  If you don't want to do this then just type
+
+```
+run_cfastbot
+```
