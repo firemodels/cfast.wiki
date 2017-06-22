@@ -9,6 +9,7 @@ cat.exe
 curl.exe
 cut.exe
 gawk.exe
+get_time.exe
 grep.exe
 head.exe
 make.exe
