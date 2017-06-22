@@ -1,1 +1,18 @@
 CFASTbot is a script that automatically compiles CFAST, runs its verification and validation cases, and compiles its manuals. It runs either under Windows or linux.
+
+### Preliminaries for running CFASTbot under Windows
+
+CFASTbot uses several unix/linux commands.  You'll need to install software for (at least) the following Unix commands on your machine:
+```
+cat.exe
+curl.exe
+cut.exe
+gawk.exe
+grep.exe
+head.exe
+make.exe
+sed.exe
+tail.exe
+wc.exe
+```
+To install Unix commands for Windows go [here](http://gnuwin32.sourceforge.net). These don't have to be in a particular location, just somewhere in your path so that they are accessible from the command line.
