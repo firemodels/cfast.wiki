@@ -2,7 +2,8 @@ CFASTbot is a script that automatically compiles CFAST, runs its verification an
 
 ### Preliminaries for running CFASTbot under Windows
 
-CFASTbot uses several unix/linux commands.  You'll need to install software for (at least) the following Unix commands on your machine:
+* CFASTbot uses several unix/linux commands.  You'll need to install software for (at least) the following Unix commands on your machine:
+
 ```
 cat.exe
 curl.exe
@@ -15,4 +16,6 @@ sed.exe
 tail.exe
 wc.exe
 ```
-To install Unix commands for Windows go [here](http://gnuwin32.sourceforge.net). These don't have to be in a particular location, just somewhere in your path so that they are accessible from the command line.
+ To install Unix commands for Windows go [here](http://gnuwin32.sourceforge.net). These don't have to be in a particular location, just somewhere in your path so that they are accessible from the command line.
+
+* [Clone the cfast and bot repos](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)
