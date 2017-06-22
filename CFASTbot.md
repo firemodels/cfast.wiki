@@ -19,3 +19,7 @@ wc.exe
  To install Unix commands for Windows go [here](http://gnuwin32.sourceforge.net). These don't have to be in a particular location, just somewhere in your path so that they are accessible from the command line.
 
 * [Clone the cfast and bot repos](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)
+
+### Running CFASTbot under Windows
+
+### Running CFASTbot under Linux or OSX (the mac)
