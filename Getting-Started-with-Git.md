@@ -1,20 +1,16 @@
-### Introduction
+The CFAST project make use of Git for version control. This wiki provides the basic steps to clone the GitHub CFAST repository on your local machine.  More detailed notes on using Git are given [here](https://github.com/firemodels/fds/wiki/Git-Notes:-Miscellaneous-Features).
 
-There are several ways to contribute to a project with Git.  Since most of the current collaborators on this project are "newbies" to Git, the purpose of this Wiki is to prevent "wild west" code slinging by setting some guidelines for workflow.  It provides the steps necessary to get up and running with a CFAST repository on your local machine. These are guidelines, not laws, and there are certainly other ways to accomplish the same tasks.  Notes describing how to perform specific tasks using Git are given [here](https://github.com/firemodels/fds/wiki/Git-Notes:-Miscellaneous-Features).
+## Installing Git on your local machine
 
-The Git guru is Scott Chacon.  Here is a link to his [Pro Git book](https://git-scm.com/book/en/v2). Chapter 2 on Git basics and chapter 3 on branching are especially useful.  And here is a link to his long [YouTube video Introduction to Git](https://www.youtube.com/watch?v=ZDR433b0HJY).  There is a ton of information here.  The step-by-step instructions below are meant to distill most of this down to a workflow we can all follow.  Let us know if something does not work right.
-
-### Getting Started
-
-#### Install Git on your local machine
 Mac and Linux users will likely already have Git installed.  To confirm this, open a terminal and type
 ```
 $ git --version
 git version 2.4.0
 ```
-To install Git for Windows go [here](https://git-scm.com/download/win). Typically, running git commands from the Git Command Prompt, installed as part of the Git for Windows package work best since the two-factor authorization we use with Github is more difficult to set up in the regular Windows Command Prompt.
+For Windows, we recommend that you use the [GitHub Windows Desktop Client](https://desktop.github.com/). Typically, running commands from the Git Command Prompt, installed as part of the Git for Windows package work best since the two-factor authorization we use with Github is more difficult to set up in the regular Windows Command Prompt.
 
 #### Install Unix Command line tools on your local machine (Windows only)
+
 In this wiki, I assume you'll be setting your repos up on a Windows machine.  The CFAST scripts depend on a number of Unix commands.  You'll need to install software for (at least) the following Unix commands on your machine:
 ```
 cat.exe
