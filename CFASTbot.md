@@ -1,0 +1,1 @@
+CFASTbot is a script that automatically compiles CFAST, runs its verification and validation cases, and compiles its manuals. It runs either under Windows or linux.
