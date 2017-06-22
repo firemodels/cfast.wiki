@@ -22,4 +22,8 @@ wc.exe
 
 ### Running CFASTbot under Windows
 
+* cd bot\Cfastbot
+
+  To see usageinfo on the cfastebot script type: `run_cfastbot -help`
+
 ### Running CFASTbot under Linux or OSX (the mac)
