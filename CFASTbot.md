@@ -16,8 +16,11 @@ make.exe
 sed.exe
 tail.exe
 wc.exe
+pdflatex
 ```
  To install Unix commands for Windows go [here](https://sourceforge.net/projects/unxutils/) and click on the Download link.  After unzipping the downloaded file, locate the directory usr/local/wbin and add it your path.
+
+To install pdflatex go [here](https://miktex.org/download) and click on the 64 bit Basic Installer button.
 
 * [Clone the cfast and bot repos](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)
 
