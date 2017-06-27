@@ -1,3 +1,9 @@
+# Version 7.2.3 (June 30, 2017)
+
+Bug fixes only in this release.
+
+Correct an error in calculation of target radiation view factor for compartments that are offset from the origin. This only makes a difference for multiple compartment cases where targets are included in compartments that are not located at (0,0,0). Impact is usually small, but can cause the results to be nonsensical.
+
 # Version 7.2.2 (May 23, 2017)
 
 Bug fixes only in this release.
