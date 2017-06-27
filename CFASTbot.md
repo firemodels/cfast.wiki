@@ -8,20 +8,18 @@ cat.exe
 curl.exe
 cut.exe
 gawk.exe
-get_time.exe
 grep.exe
 head.exe
 make.exe
 sed.exe
 tail.exe
 wc.exe
-pdflatex
 ```
-To install these Unix commands for Windows go [here](https://sourceforge.net/projects/unxutils/) and click on the Download link.  After unzipping the downloaded file, locate the directory usr/local/wbin and add it your path.
+To install these Unix commands for Windows go [here](https://sourceforge.net/projects/unxutils/) and click on the Download link.  After unzipping the downloaded file, locate the directory `usr/local/wbin` and add it your path.
 
 To install PDF-LaTeX go [here](https://miktex.org/download) and click on the 64 bit `Basic Installer` button.
 
-[Clone the cfast and bot repos](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)
+To clone the cfast and bot repos, follow these [instructions](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)
 
 ### Running CFASTbot under Windows
 
