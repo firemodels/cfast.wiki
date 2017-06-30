@@ -1,36 +1,44 @@
-This is a summary of how to compile the CFAST Validation Guide. This consists of running and processing the CFAST verification and validation cases. These cases are run and processed with each minor release of CFAST.
+This wiki describes how to compile the CFAST Validation Guide, which consists of running the CFAST verification and validation cases, plotting the results with Matlab, and compiling the guide with LaTeX. 
 
 ## Required Software
 
-  CFAST (the latest CFAST installation)
+  * CFAST (the latest CFAST installation)
 
-  Git client
+  * Git client
   
-  Matlab
+  * Matlab
   
-  LaTeX, preferably PDF-LaTeX.
+  * LaTeX, preferably PDF-LaTeX
+
+Note that you should not need a Fortran or C compiler to perform this task, although for the moment there is a Fortran utility routine that you will need to compile and store on your computer. This routine will eventually be replaced by a Matlab script.
 
 ## Initial Tasks
 
 The process has a number of prerequisite steps:
 
-Install CFAST
+  * Install CFAST on your computer
 
-Fork and clone the CFAST Repository onto your machine. 
+  * Fork and clone the CFAST GitHub repository onto your machine 
 
 The CFAST executable used for running the validation cases is located in `cfast/Utilities/for_bundle/Bin`. Copy the CFAST executable you want to use to this folder and name it `cfast.exe`. If you do not have a Fortran compiler, you can find `cfast` (linux) or `cfast.exe` (Windows) in the installation folder.
 
 On Windows only: Add the program `background.exe` (available in the CFAST installation) to a folder that is in your path, i.e. so that the scripts can find it.
 
-On Windows and linux: Add the executable `VandV_Calcs.exe` to a folder that is in your path.
+On Windows and linux: Add the executable `VandV_Calcs.exe` to a folder that is in your path. This program is located in `cfast/Source/VandV_Calcs`.
 
 ## Organization
 
 Each sub-folder under the Validation folder of the Repository represents an experimental test series. Within each folder, you will find a folder called `Experimental_Data` and a number of CFAST input files, one for each validation case.  For some data sets, there are a sufficient number of cases that each case is located in a folder of its own. However, it is preferred that you keep all the CFAST input files in the same folder.
 
+The `Verification` folder is organized in a similar way, but there is no experimental data.
+
 ## Running the Cases
 
-In Windows, the CFAST validation suite is run using the batch file `runall.bat` located in the validation folder.  This batch script deletes any old simulation results and runs all of the CFAST cases included in the validation suite.  Allow 15 - 30 minutes for the suite to run, depending on your computer speed.
+In Windows, the CFAST validation suite is located in `cfast/Validation`.   To run all the cases under Windows, type:
+```
+runall ALL
+```
+This batch script runs all of the CFAST cases included in the validation suite.  Allow 15 to 30 minutes for the suite to run, depending on your computer speed.
 
 Windows: in the same `Validation` folder, run the batch file `runvv.bat`. This program processes a few special cases.
 
