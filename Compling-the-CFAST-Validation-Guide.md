@@ -36,15 +36,15 @@ Windows: in the same `Validation` folder, run the batch file `runvv.bat`. This p
 
 Windows: cd to the `Verification` folder and run the batch file `runall.bat`. This runs the verification cases.
 
-## Generate comparison plots and statistics using dataplot.m
+## Generate comparative plots using Matlab
 
-The preferred method for plotting comparisons of experimental data and CFAST predictions is by using the Matlab script called `cfast/Utilities/Matlab/scripts/dataplot.m`. This script assumes that there are two comma-delimited spreadsheet files containing columnated data that can be plotted side by side on the same graph. Multiple pairs of columns can be plotted. 
+cd to `cfast/Utilities/Matlab` and run the Matlab scripts called `CFAST_validation_script.m` and then run the script called `CFAST_verification_script.m`. These two scripts create all the plots that are included in the CFAST Validation Guide. If you are not adding cases to the V&V suite, this is all you need to do.
 
-In `cfast/Utilities/Matlab` there is a file called `CFAST_validation_dataplot_inputs.csv` which contains all of the information to make the plots you find in the CFAST Validation Guide. The entries are organized by the type of output quantity. The first rows are for HGL (Hot Gas Layer) temperature. Most compartment fire validation cases include a comparison of HGL temperature and depth. 
+If you are adding cases, note that both the validation and verification scripts make use of another Matlab script called `cfast/Utilities/Matlab/scripts/dataplot.m`. This script assumes that there are two comma-delimited spreadsheet files containing columnated data that can be plotted side by side on the same graph. Multiple pairs of columns can be plotted. In `cfast/Utilities/Matlab` there are two files called `CFAST_validation_dataplot_inputs.csv` and `CFAST_verification_dataplot_inputs.csv` which contain all of the information to make the plots you find in the CFAST Validation Guide. The entries in `CFAST_validation_dataplot_inputs.csv` are organized by the type of output quantity. The first rows are for HGL (Hot Gas Layer) temperature. Most compartment fire validation cases include a comparison of HGL temperature and depth. The entries in `CFAST_verification_dataplot_inputs.csv` are simply in alphabetical order.
 
 A detailed explanation of the columns within the dataplot input file is found in the wiki [Using the Matlab script dataplot.m](https://github.com/firemodels/fds/wiki/Using-the-Matlab-script-dataplot.m)
 
-## Compiling the CFAST Validation Guide
+## Compiling the CFAST Validation Guide using PDF-LaTeX
 
 You do not have to rerun the Validation Suite if you just want to compile the CFAST Validation Guide (assuming these have been run earlier). But you do have to run the Matlab script CFAST_validation_script.m to make all the figures. Here is how you do it:
 
