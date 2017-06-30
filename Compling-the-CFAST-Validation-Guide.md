@@ -45,17 +45,12 @@ If you are adding cases, note that both the validation and verification scripts 
 A detailed explanation of the columns within the dataplot input file is found in the wiki [Using the Matlab script dataplot.m](https://github.com/firemodels/fds/wiki/Using-the-Matlab-script-dataplot.m)
 
 ## Compiling the CFAST Validation Guide using PDF-LaTeX
-
-You do not have to rerun the Validation Suite if you just want to compile the CFAST Validation Guide (assuming these have been run earlier). But you do have to run the Matlab script CFAST_validation_script.m to make all the figures. Here is how you do it:
-
-  Start up Matlab and cd to the Validation/Matlab folder of the Repository.
   
-  Type: CFAST_validation_script at the Matlab command prompt.
-  
-  After about 15 to 30 minutes (depending on your computer speed), cd to docs/Validation_Guide and at the command prompt type: pdflatex Validation_Guide.tex, or invoke PDFLaTeX from within your LaTeX editor/processor.
-  
-  Type: bibtex Validation_Guide, noting that the .tex is not needed by bibtex, or just remember to run BibTeX from within your LaTeX editor/processor.
-  
-  Type: pdflatex Validation_Guide.tex twice again to fully establish all the cross-linked references.
-  
-  Inspect the various plots and graphs in the Guide for accuracy.
+Go to the folder called `cfast/Manuals/Validation_Guide` run `pdflatex` on the file `Validation_Guide.tex`. You can do this at the command prompt or using a LaTeX editor. If you are working from the command prompt, you will probably have to run the sequence of commands to fully compile the document:
+```
+pdflatex Validation_Guide.tex
+bibtex Validation_Guide
+pdflatex Validation_Guide.tex
+pdflatex Validation_Guide.tex
+```
+On a linux machine, there is a script called `make_guide.sh`, and on a Windows machine `make_guide.bat` that does this for you.
