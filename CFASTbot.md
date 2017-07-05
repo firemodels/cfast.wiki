@@ -1,8 +1,8 @@
-CFASTbot is a script that automatically compiles CFAST, runs its verification and validation cases, and compiles its manuals. It runs either under Windows or linux.
+CFASTbot is a script that automatically compiles CFAST, runs its verification and validation cases, and compiles its manuals. It runs on either Windows or linux.
 
 ### Preliminaries for running CFASTbot under Windows
 
-CFASTbot uses several unix/linux commands.  You'll need to install software for the following Unix commands on your Windows computer:
+CFASTbot uses several Unix/Linux commands.  You'll need to install software for the following Unix commands on your Windows computer:
 ```
 cat.exe
 curl.exe
@@ -33,6 +33,10 @@ This will clean and update your repo.  If you don't want to do this then just ty
 ```
 run_cfastbot
 ```
+
+If you don't have an Intel C/C++ compiler, use the `-smokeview` option to use the installed Smokeview and Smokeview utilities.
+
+If you don't have and Intel Fortran compiler, use the `-cfast` option to use the installed version of cfast.
 
 ### Running CFASTbot under Linux or OSX (the Mac)
 
