@@ -8,7 +8,7 @@ Fixed adjustment to plume temperature calculation for fires along walls or in co
 
 Fixed an out of bounds error that rarely occurred in calculation of layer absorbtivity.
 
-Smokeview updated to version 6.5.4. Ceiling/floor vents now show as round or square as specified in an input file.
+Smokeview updated to version 6.5.4. Ceiling/floor vents now show as round or square as specified in an input file. Included option to show lower layer temperature in visualization.
 
 # Version 7.2.2 (May 23, 2017)
 
