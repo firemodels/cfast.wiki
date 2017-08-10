@@ -1,8 +1,14 @@
-# Version 7.2.3 (TBD)
+# Version 7.2.3 (August 11, 2017)
 
 Bug fixes only in this release.
 
 Correct an error in calculation of target radiation view factor for compartments that are offset from the origin. This only makes a difference for multiple compartment cases where targets are included in compartments that are not located at (0,0,0). Impact is usually small, but can cause the results to be nonsensical.
+
+Fixed adjustment to plume temperature calculation for fires along walls or in corners. Previously the plume entrainment had this adjustment but not the plume temperature calculation.
+
+Fixed an out of bounds error that rarely occurred in calculation of layer absorbtivity.
+
+Smokeview updated to version 6.5.4. Ceiling/floor vents now show as round or square as specified in an input file.
 
 # Version 7.2.2 (May 23, 2017)
 
