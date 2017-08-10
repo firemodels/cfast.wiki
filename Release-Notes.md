@@ -2,7 +2,7 @@
 
 Bug fixes only in this release.
 
-Correct an error in calculation of target radiation view factor for compartments that are offset from the origin. This only makes a difference for multiple compartment cases where targets are included in compartments that are not located at (0,0,0). Impact is usually small, but can cause the results to be nonsensical.
+Corrected an error in calculation of target radiation view factor for compartments that are offset from the origin. This only makes a difference for multiple compartment cases where targets are included in compartments that are not located at (0,0,0). Impact is usually small, but can cause the results to be nonsensical.
 
 Fixed adjustment to plume temperature calculation for fires along walls or in corners. Previously the plume entrainment had this adjustment but not the plume temperature calculation.
 
