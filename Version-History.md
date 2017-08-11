@@ -1,10 +1,10 @@
-#Version 7
+# Version 7
 
 See the [release notes](https://github.com/firemodels/cfast/wiki/Release-Notes) for version 7.
 
-#Version 6
+# Version 6
 
-##Version 6.2.0 (October 31, 2011)
+## Version 6.2.0 (October 31, 2011)
         
 Added plume centerline temperature calculation from work of McCaffrey, Heskestad, and Evans. This is
 now used for the surrounding gas temperature for target calculations. Note that at this 
@@ -21,7 +21,7 @@ Forcheck to ensure call and variable consistency, additional and repeated valida
         
 Added detailed discussion of CFAST's fire chemistry and target calculations to Technical Reference Guide.  Updated User's Guide and Validation Guide for latest version.
 
-##Version 6.1.1 (February 4, 2009)
+## Version 6.1.1 (February 4, 2009)
         
 Added a new species, labeled TS, to track flow through compartments. TS is a trace
 species produce during pyrolysis and is not affected by combustion. The assumption
@@ -70,7 +70,7 @@ mechanical ventilation fans in more than one compartment. Calculation was
 correct for fully-opened mechanical vents.
         
         
-##Version 6.0.10 (January 11, 2007)
+## Version 6.0.10 (January 11, 2007)
         
 Beginning with version 6.0.10, CFAST and CEdit were compiled with Visual Studio
 2005. This means that both new and existing users of earlier versions of the
@@ -111,7 +111,7 @@ line. Note that vertical heat transfer always assumes a fraction of one
 for the connection.
         
         
-##Version 6.0.9 (May 15, 2006)
+## Version 6.0.9 (May 15, 2006)
 
 Corrected error in CFAST where ignition time of a fire was off by 1 s when 
 specified ignition time was t = 0 s.
@@ -128,7 +128,7 @@ default rather thankg/kg (dimensionless). This would lead to incorrect
 species yields for simulations with user selected units other than kg for mass 
 and s for time.
 		
-##Version 6.0.8 (February 28, 2006)
+## Version 6.0.8 (February 28, 2006)
 
 Corrected errors in the calculation of unburned fuel that caused the 
 fuel not to burn in compartments remote from the fire room. Ignition 
@@ -145,7 +145,7 @@ files can be moved to the new data directory created during installation of the
 software.
 
 		
-##Version 6.0.7 (February 1, 2006)
+## Version 6.0.7 (February 1, 2006)
 		
 Corrected an error in the horizontal flow routine that prevented printout of 
 vent flow values for some vents
@@ -155,7 +155,7 @@ assigned a default value of 0 rather than the CFAST assumed value of -1.
 This caused erroneous calculation of corridor flows allowing excessive 
 temperatures in hallways to be calculated.
 		
-##Version 6.0.5 (October 1, 2005)
+## Version 6.0.5 (October 1, 2005)
 		
 Add target normal calculation to CEdit, and extend object plotting in GUI to all 
 object variables. Add error checking for objects and detectors placed outside 
@@ -184,7 +184,7 @@ does this calculation, with a warning at 2 MW/m3, and a stop with the error
 code 221 at 4 MW/m3. The minimum object volume is now 1.0x10-6 m3.
 
 		
-##Version 6.0.1 (June 1, 2005)
+## Version 6.0.1 (June 1, 2005)
 		
 Initial release of version 6 of CFAST, including a Windows version of the CEdit 
 graphical user interface. Fires are now treated as objects, which can be placed 
@@ -192,8 +192,8 @@ and sized within compartments. Mechanical ventilation has been simplified to
 fan/opening pairs, and all vents (vertical flow, horizontal flow and forced 
 flow) can be turned off or on (single instance).
 
-#Version 5
-##Version 5.1.1 (May 1, 2004)
+# Version 5
+## Version 5.1.1 (May 1, 2004)
 
 There was an error in the HCR (hydrogen/carbon ratio) calculation. It introduced about a 6% error into the pyrolysis calculation. Version 5.1.0 (March 1, 2004)
 
@@ -212,32 +212,34 @@ Fix a printout error: the size of the fire was reported incorrectly in some case
 The workspace for the solver was not dimensioned correctly, so CFAST could not do 30 compartments. This has been fixed.
 
 (These fixes have been done in 3.1.7 as well)
-#Version 4
-##Version 4.0.1 (March 1, 2000)
+
+# Version 4
+## Version 4.0.1 (March 1, 2000)
 
 This release runs as an application under the Windows series of operating systems. New phenomena: horizontal heat conduction (wall/wall) (HHEAT), horizontal smoke flow in corridors (HALL), variable geometry for compartments (ROOMA, ROOMH).
 
 Fonts must be in the "font" directory off the "bin" folder.
-#Version 3
-##Version 3.1.7 (October 1, 2001)
+
+# Version 3
+## Version 3.1.7 (October 1, 2001)
 
 Add initialization in dofire and fires. Fix an indexing problem in solve. Both problems appeared with the release of Windows 2000 from Windows 98.
-##Version 3.1.6 (November 1, 1999)
+## Version 3.1.6 (November 1, 1999)
 
 This is the last full GUI (FAST). Add "constrained/with flashover" to FAST as a fire type (note, this is not carried into CFAST!)
-##Version 3.1.5 (April 1, 1999)
+## Version 3.1.5 (April 1, 1999)
 
 The program Build is included, along with sample files and documentation, which can be used to generate ".pic" files for the VIEW command. Reportss has been fixed to include target temperatures in the output. New phenomena: single zone switch (single layer model).
-##Version 3.1.4 (July 1, 1998)
+## Version 3.1.4 (July 1, 1998)
 
 Fix compatibility between FAST and CFAST. The history files were not compatible
-##Version 3.1.3 (April 1, 1998)
+## Version 3.1.3 (April 1, 1998)
 
 Fix fonts for FAST (remove wddraw from an explicit include in fast and fastlite), file naming error in the spreadsheet output, incorrect entrainment when the fire is in the upper layer and eliminate heat conduction thru the ceiling/floor connection to the outside (nputp)
-##Version 3.1.2 (January 1, 1998)
+## Version 3.1.2 (January 1, 1998)
 
 Fix boundary condition for vertical flow to the outside. New phenomena: vertical heat flow.
-##Version 3.1.1 (October 1, 1997)
+## Version 3.1.1 (October 1, 1997)
 
 Fix font interface for metawindows. The fortran-c interface could sometimes cause a page fault. Fonts are now names devfntnn.fnt where nn=1 to 24 (4 is the default). Note that font changes used in labels are permanent for the session, so the bracket |Hnn .... |H04 should be used. Removed O(n**2) data structures (about 40 arrays). Added a non-rectangular room option - roomhgt, roomarea are the key words. Wind - wind now applies to vents rather than rooms (couldn't do from vs back) - effect of wind was zero for ground floor rooms. wind induced pressure rise is now calculated at the average of the floor and ceiling elevation Initialize inside and outside pressure and temperature to the same lapse rate.
 
@@ -254,8 +256,8 @@ Improved stability of mechanical ventilation routines so that solution converges
 
 Modules in the release: CFAST (main model), fast (gui data editor), cplot (plotting package), report (report utility), reportss utility to generate spread sheet format, reportg to provide graphics playback, bintoasc to convert binary history files to ascii text files, compare to compare two separate CFAST runs (using ascii text files) and compinfo to summarize output from compare .
 
-#Version 2
-##Version 2.1.1/ H1.2 "fix on fail" update (January 1, 1995)
+# Version 2
+## Version 2.1.1/ H1.2 "fix on fail" update (January 1, 1995)
 
 Fixed optional ceiling jet calculation to not take into account lower wall surfaces. Too much energy was lost through the lower wall.
 
@@ -271,30 +273,30 @@ Corrected interaction between fire size and plume entrainment. Before the fix, C
 1) Determine the plume entrainment in FIRPLM via McCaffrey's method using the fire size unconstrained by the available oxygen.
 
 2) Once the actual fire size is calculated from the available oxygen in CHEMIE, a new estimate for the plume entrainment is determined by a simple linear correction. Since the plume entrainment is not a linear function of the fire size and the fire size depends on the oxygen entrained, this simple process can lead to an inconsistency between the fire size (calculated from the unconstrained plume entrainment) and the new estimate of the plume entrainment. For very large fires where the fire size is limited by the amount of oxygen entrained, this can lead to significant differences between the calculated fire size and the amount of oxygen actually available for the combustion. The fix is a simple one: when the fire is limited by the available oxygen entrained into the plume, the plume entrainment and fire size are both re-calculated by calling FIRPLM and CHEMIE a second time to get a better estimate of the actual oxygen available (and thus the actual fire size).
-##Version 2.0.1 (February 13, 1994) - H 1.2
+## Version 2.0.1 (February 13, 1994) - H 1.2
 
 Corrected flow through horizontal openings (VVENT). In some test cases (where significant flow occurred from upper room to lower room), model would calculate extremely low temperatures in the lower room. Corrected species mass balance. For very large fires in small rooms, species mass fractions would not sum to unity when fire became oxygen limited. Printed output file is now placed in the data subdirectory along with the input data file.
-##Version 2.0 (August 23, 1993)
+## Version 2.0 (August 23, 1993)
 
 Code restructured for future addition of a flame spread model. Consolidated calculation of hazardous conditions (and colors for plotting of them). Added a new THERMAL.DF file taken from Incorpera and DeWitt. New conduction routine. New convection routine. Use Watcom Fortran compiler. Printout routine has been totally rewritten to provide additional information with a consistent format.
 
-#Version 1
-##Version 1.6.2 (December 1, 1992)
+# Version 1
+## Version 1.6.2 (December 1, 1992)
 
 Implement a faster initialization routine, and better selection rules for vertical flow. We now use the Pharlap memory expander which supports more display drivers. Mechanical ventilation is now tightly coupled with vertical and horizontal flow routines.
-##Version 1.5 (June, 1, 1992)
+## Version 1.5 (June, 1, 1992)
 
 Added object specification (heat loss, ...), a more robust ODE solver (DASSL), restructured code to include physical interface routines for each physical phenomenon, and CEdit support for all modeling features.
 ##Version 1.4 (February 1, 1992)
 
 Added multiple fires, history file compression, extended memory, vertical flow, multiwall radiation model, distributed mechanical ventilation ducts, ceiling jet and 3D positioning of fires. The number of compartments was increased to 15.
-##CFAST Version 1.0 (May 1, 1990)
+## CFAST Version 1.0 (May 1, 1990)
 An amalgam of FAST 18.5 and CCFM -- functionally equivalent to FAST but more modular like CCFM.
 
-#FAST Version 18
-##FAST version 18.5 (May 1, 1990)
+# FAST Version 18
+## FAST version 18.5 (May 1, 1990)
 
 HAZARD version 1.1
-##FAST version 18.3 (July 1988)
+## FAST version 18.3 (July 1988)
 
 HAZARD I version 1.0
