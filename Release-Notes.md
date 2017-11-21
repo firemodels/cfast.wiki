@@ -1,3 +1,9 @@
+# Version 7.2.4 (November 21,2017)
+
+Bug fix only in this release.
+
+Corrected an error in CEdit that did not correctly write an input files when vent opening and closing ramps were used in more than one mechanical ventilation system. In this case, CFAST would not run the file. Only CEdit changed.  CFAST.exe is still at version 7.2.3.
+
 # Version 7.2.3 (August 11, 2017)
 
 Bug fixes only in this release.
