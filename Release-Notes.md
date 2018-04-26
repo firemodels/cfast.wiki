@@ -1,18 +1,18 @@
 # Version 7.3 (tba)
 
-Completely new input file format similar to that used for FDS. See Appendix A in the CFAST User's Guide for details. Some really old input files will need to be recreated from scratch to work with this version.  Newer input file should convert to the new format when you save the file.
+Completely new input file format similar to that used for FDS. See Appendix A in the CFAST User's Guide for details. Some really old input files will need to be recreated from scratch to work with this version.  Newer input files should convert to the new format when you save the file.
 
 Added calculation of gas and convected heat tenability (based on ISO 13571) at all target locations. Verification cases added for both.
 
-Added calculation of target temperature for adiabatic targets.
+Added calculation of target temperature for adiabatic targets. Verification case added.
 
 Added calculation of smoke concentration for both smoldering and flaming smoke generation.
 
-CFAST now automatically determines whether to use a wall or corner fire plume algorithm based on the fire area.
+CFAST now automatically determines whether to use a wall or corner fire plume algorithm based on the fire area and proximity to a wall or corner.
 
-Corrected calculation of door jet fires to correctly account for multiple fires. Previously, it was simply assumed that door jet fires were methane fuel.
+Updated calculation of door jet fires to correctly account for multiple fires. Previously, it was simply assumed that door jet fires were methane fuel.
 
-Fixed and error in target radiation for compartment that are offset from the origin.
+Fixed an error in target radiation for compartment that are offset from the origin.
 
 Fixed an error in the specification of orientation for mechanical flow into compartments. Minor effect on layer mixing art the vent.
 
