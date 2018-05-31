@@ -16,7 +16,7 @@ Fixed an error in target radiation for compartment that are offset from the orig
 
 Fixed an error in the specification of orientation for mechanical flow into compartments. Minor effect on layer mixing art the vent.
 
-Added new validation cases for wall and corner fires from the NIST/NRC wall, corner, and enclosure fires tests. Added new validation cases for wall and ceiling/floor vents from the NIST vent study tests. Added additional verification cases for fire chemistry and radiation exchange to surfaces.
+Added new validation cases for wall and corner fires from the NIST/NRC wall, corner, and enclosure fires tests. Added new validation cases for wall and ceiling/floor vents from the NIST vent study tests. Added additional verification cases for fire chemistry and radiation exchange to surfaces. Corrected fire location for UL/NIST Vents study tests.
 
 # Version 7.2.4 (November 21,2017)
 
