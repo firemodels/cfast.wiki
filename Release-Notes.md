@@ -12,9 +12,11 @@ CFAST now automatically determines whether to use a wall or corner fire plume al
 
 Updated calculation of door jet fires to correctly account for multiple fires. Previously, it was simply assumed that door jet fires were methane fuel.
 
-Fixed an error in target radiation for compartment that are offset from the origin.
+Fixed an error where CFAST would crash with a very large number (>2500) of vertical vents in a single simulation. 
 
-Fixed an error in the specification of orientation for mechanical flow into compartments. Minor effect on layer mixing art the vent.
+Fixed an error in target radiation for compartments that are offset from the origin.
+
+Fixed an error in the specification of orientation for mechanical flow into compartments. Minor effect on layer mixing art the vent. Fixed an error in the printed output for mechanical vent cross-sectional area. Calculations and spreadsheet outputs were correct. Fixed an error in trace species filtering for mechanical vent flow into the lower layer of a compartment.
 
 Added new validation cases for wall and corner fires from the NIST/NRC wall, corner, and enclosure fires tests. Added new validation cases for wall and ceiling/floor vents from the NIST vent study tests. Added additional verification cases for fire chemistry and radiation exchange to surfaces. Corrected fire location for UL/NIST Vents study tests.
 
