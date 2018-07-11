@@ -6,7 +6,7 @@ Added calculation of gas and convected heat tenability (based on ISO 13571) at a
 
 Added calculation of target temperature for adiabatic targets. Verification case added.
 
-Added calculation of smoke concentration for both smoldering and flaming smoke generation.
+Added calculation of smoke concentration for both smoldering and flaming smoke generation. Verification case added.
 
 CFAST now automatically determines whether to use a wall or corner fire plume algorithm based on the fire area and proximity to a wall or corner.
 
