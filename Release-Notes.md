@@ -1,4 +1,4 @@
-# Version 7.3 (tba)
+# Version 7.3 (July 13, 2018)
 
 Completely new input file format similar to that used for FDS. See Appendix A in the CFAST User's Guide for details. Some really old input files will need to be recreated from scratch to work with this version.  Newer input files should convert to the new format when you save the file.
 
@@ -20,7 +20,7 @@ Fixed an error in the specification of orientation for mechanical flow into comp
 
 Added new validation cases for wall and corner fires from the NIST/NRC wall, corner, and enclosure fires tests. Added new validation cases for wall and ceiling/floor vents from the NIST vent study tests. Added additional verification cases for fire chemistry and radiation exchange to surfaces. Corrected fire location for UL/NIST Vents study tests.
 
-# Version 7.2.4 (November 21,2017)
+# Version 7.2.4 (November 21, 2017)
 
 Bug fix only in this release.
 
