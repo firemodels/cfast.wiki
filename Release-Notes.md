@@ -16,6 +16,8 @@ Fixed an error where CFAST would crash with a very large number (>2500) of verti
 
 Fixed an error in target radiation for compartments that are offset from the origin.
 
+Fixed an error where CFAST would calculate a lower layer temperature hotter than the upper layer when there was a very small layer at near-ambient temperature.
+
 Fixed an error in the specification of orientation for mechanical flow into compartments. Minor effect on layer mixing art the vent. Fixed an error in the printed output for mechanical vent cross-sectional area. Calculations and spreadsheet outputs were correct. Fixed an error in trace species filtering for mechanical vent flow into the lower layer of a compartment.
 
 Added new validation cases for wall and corner fires from the NIST/NRC wall, corner, and enclosure fires tests. Added new validation cases for wall and ceiling/floor vents from the NIST vent study tests. Added additional verification cases for fire chemistry and radiation exchange to surfaces. Corrected fire location for UL/NIST Vents study tests.
