@@ -1,6 +1,6 @@
 # Version 7.3 (July 13, 2018)
 
-Completely new input file format similar to that used for FDS. See Appendix A in the CFAST User's Guide for details. Some really old input files will need to be recreated from scratch to work with this version.  Newer input files should convert to the new format when you save the file.
+**Completely new input file format similar to that used for FDS. See Appendix A in the CFAST User's Guide for details. Some really old input files will need to be recreated from scratch to work with this version.  Newer input files should convert to the new format when you save the file.**
 
 Added calculation of gas and convected heat tenability (based on ISO 13571) at all target locations. Verification cases added for both.
 
