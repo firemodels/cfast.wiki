@@ -1,3 +1,21 @@
+# Version 7.3.1 (December 2018)
+
+Added calculation of smoke obscuration at a target's location as an indicator of tenability.
+
+Added the ability for output times and simulation times to be real rather than just integer values.
+
+Corrected an issue in underventilated burning where fire could use more oxygen that was actually entrained into a plume. This may cause some scenarios to exhibit lower heat released in the fire room and remaining burning to take place in a vent fire from the fire room.
+
+Corrected input units for vents opening at a specified heat flux in namelist input. Input units should be kW/m^2.
+
+Corrected an error in CEdit where old format spreadsheet inputs for thermal properties would not import correctly. 
+
+Corrected an error in CEdit where fires would not show up in the list of available calculated normal vectors for targets or other fires.
+
+Fixed an error in the fire radiation calculation when a target was very close to the calculated location of the fire's point source for radiation.
+
+Added new verification cases for trace species production.
+
 # Version 7.3 (July 13, 2018)
 
 **Completely new input file format similar to that used for FDS. See Appendix A in the CFAST User's Guide for details. Some really old input files will need to be recreated from scratch to work with this version.  Newer input files should convert to the new format when you save the file.**
