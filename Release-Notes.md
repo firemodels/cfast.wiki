@@ -4,9 +4,21 @@ Added calculation of smoke obscuration at a target's location as an indicator of
 
 Added the ability for output times and simulation times to be real rather than just integer values.
 
+Added and namelist input to &MISC to allow setting of fuel-specific specific extinction coefficient for smoldering and flaming smoke.
+
 Corrected an issue in underventilated burning where fire could use more oxygen that was actually entrained into a plume. This may cause some scenarios to exhibit lower heat released in the fire room and remaining burning to take place in a vent fire from the fire room.
 
+Corrected an error in the outside pressure offset initialization for mechanical vents connected to the outside. This only impacts scenarios where the outside ambient pressure is drastically different that the inside ambient pressure.
+
+Corrected an issue where wall heat transfer connections would not work properly with the new namelist input file format.
+
 Corrected input units for vents opening at a specified heat flux in namelist input. Input units should be kW/m^2.
+
+Corrected the default for mechanical ventilation orientation to be vertical consistent with the user's guide.
+
+Corrected initialization of spreadsheet output for smoke obscuration triggered detectors.
+
+Corrected an issue in CEdit where vent opening and closing by time would not display or edit properly if there was a vent in the simulation that did not have any open/close specification (i.e., the vent was open all the time).
 
 Corrected an error in CEdit where old format spreadsheet inputs for thermal properties would not import correctly. 
 
