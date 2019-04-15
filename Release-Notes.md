@@ -8,7 +8,7 @@ Added and namelist input to &MISC to allow setting of fuel-specific specific ext
 
 Corrected an issue in underventilated burning where fire could use more oxygen that was actually entrained into a plume. This may cause some scenarios to exhibit lower heat released in the fire room and remaining burning to take place in a vent fire from the fire room.
 
-Corrected an error in the outside pressure offset initialization for mechanical vents connected to the outside. This only impacts scenarios where the outside ambient pressure is drastically different that the inside ambient pressure.
+Corrected an error in the outside pressure offset initialization for mechanical vents connected to the outside. This only impacts scenarios where the outside ambient pressure is drastically different than the inside ambient pressure.
 
 Corrected an issue where wall heat transfer connections would not work properly with the new namelist input file format.
 
