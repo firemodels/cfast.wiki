@@ -4,7 +4,7 @@ Added calculation of smoke obscuration at a target's location as an indicator of
 
 Added the ability for output times and simulation times to be real rather than just integer values.
 
-Added and namelist input to &MISC to allow setting of fuel-specific specific extinction coefficient for smoldering and flaming smoke.
+Added a namelist input to &MISC to allow setting of fuel-specific specific extinction coefficient for smoldering and flaming smoke.
 
 Corrected an issue in underventilated burning where fire could use more oxygen that was actually entrained into a plume. This may cause some scenarios to exhibit lower heat released in the fire room and remaining burning to take place in a vent fire from the fire room.
 
