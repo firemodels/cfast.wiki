@@ -1,4 +1,4 @@
-# Version 7.3.1 (TBD)
+# Version 7.3.1 (May 17, 2019)
 
 Added calculation of smoke obscuration at a target's location as an indicator of tenability.
 
