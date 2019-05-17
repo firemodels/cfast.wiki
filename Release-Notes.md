@@ -14,7 +14,7 @@ Corrected an error in the outside pressure offset initialization for mechanical 
 
 Corrected an issue where wall heat transfer connections would not work properly with the new namelist input file format.
 
-Corrected input units for vents opening at a specified heat flux in namelist input. Input units should be kW/m^2.
+Corrected input units for vents opening at a specified temperature or heat flux in namelist input. Input units should be  °C and kW/m^2, respectively.
 
 Corrected the default for mechanical ventilation orientation to be vertical consistent with the user's guide.
 
