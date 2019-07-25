@@ -1,8 +1,10 @@
-# Version 7.4.0 (July 17, 2019)
+# Version 7.4.0 (July 25, 2019)
 
 Added the ability for HCN yield to be less than the notional yield indicated by the chemical formula of the fuel.
 
 Corrected the units of temperature on vent opening/closing by temperature. Cedit assumed units were in K; correct is C.
+
+Smokeview now visualizes wall vent flows as a parabolic velocity profile by default.
 
 # Version 7.3.1 (May 17, 2019)
 
