@@ -2,7 +2,7 @@
 
 Fixed an issue in CEdit where vent opening by time was not working correctly.
 
-Fixed an issue in CFAST where ISOsurface files were not being written correctly so smoke view would crash visualizing ISOsurfaces.
+Fixed an issue in CFAST where ISOsurface files were not being written correctly so Smokeview would crash visualizing ISOsurfaces.
 
 Fixed several Namelist inputs for &DIAG in CEdit that should only effect NIST verification tests.
 
