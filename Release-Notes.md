@@ -1,3 +1,13 @@
+# Version 7.4.1 (August 6, 2019)
+
+Fixed an issue in CEdit where vent opening by time was not working correctly.
+
+Fixed an issue in CFAST where ISOsurface files were not being written correctly so smoke view would crash visualizing ISOsurfaces.
+
+Fixed several Namelist inputs for &DIAG in CEdit that should only effect NIST verification tests.
+
+Corrected an inconsistency in the default maximum time step in Credit that caused the parameter to be written to the CFAST input file even when it was left at the default value of 2 s.
+
 # Version 7.4.0 (July 25, 2019)
 
 Added the ability for HCN yield to be less than the notional yield indicated by the chemical formula of the fuel.
