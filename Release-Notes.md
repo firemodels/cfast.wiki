@@ -1,4 +1,4 @@
-# Version 7.4.1 (August 6, 2019)
+# Version 7.4.1 (August 7, 2019)
 
 Fixed an issue in CEdit where vent opening by time was not working correctly.
 
