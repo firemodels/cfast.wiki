@@ -1,3 +1,15 @@
+# Version 7.4.2 (TBD)
+
+Added the ability for Smokeview to display the internal temperature of targets (on by default) and compartment surface temperature (off by default).
+
+Corrected units in species spreadsheet where gas species were labeled as molar fraction and should have been molar percent. Data in spreadsheets are correct.
+
+Added error message in CEdit when wall vents are in the wrong order (outside --> inside or 2 --> 1, for example). First compartment for wall vents should always be the lower numbered compartment based on the input order of the compartments.
+
+Corrected default vent location for a newly created vent. This effected only visualization.
+
+Moved rarely used details of unburned fuel from species to mass spreadsheet and make it only in validation output.
+
 # Version 7.4.1 (August 7, 2019)
 
 Fixed an issue in CEdit where vent opening by time was not working correctly.
@@ -6,7 +18,7 @@ Fixed an issue in CFAST where ISOsurface files were not being written correctly 
 
 Fixed several Namelist inputs for &DIAG in CEdit that should only effect NIST verification tests.
 
-Corrected an inconsistency in the default maximum time step in Credit that caused the parameter to be written to the CFAST input file even when it was left at the default value of 2 s.
+Corrected an inconsistency in the default maximum time step in CEdit that caused the parameter to be written to the CFAST input file even when it was left at the default value of 2 s.
 
 # Version 7.4.0 (July 25, 2019)
 
