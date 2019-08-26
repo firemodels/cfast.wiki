@@ -2,11 +2,13 @@
 
 Added the ability for Smokeview to display the internal temperature of targets (on by default) and compartment surface temperature (off by default).
 
-Corrected units in species spreadsheet where gas species were labeled as molar fraction and should have been molar percent. Data in spreadsheets are correct.
+Corrected an error that could cause CFAST to crash with certain combinations of fire ignitions in a single input file.
 
-Added error message in CEdit when wall vents are in the wrong order (outside --> inside or 2 --> 1, for example). First compartment for wall vents should always be the lower numbered compartment based on the input order of the compartments.
+Corrected units labels in the species spreadsheet where gas species were labeled as molar fraction and should have been molar percent. Data in spreadsheets are correct.
 
-Corrected default vent location for a newly created vent. This effected only visualization.
+Added an error message in CEdit when wall vents are in the wrong order (outside --> inside or 2 --> 1, for example). First compartment for wall vents should always be the lower numbered compartment based on the input order of the compartments.
+
+Corrected the default vent location for a newly created vent. This effected only visualization.
 
 Moved rarely used details of unburned fuel from species to mass spreadsheet and make it only in validation output.
 
