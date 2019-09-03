@@ -12,7 +12,9 @@ Added an error message in CEdit when wall vents are in the wrong order (outside 
 
 Corrected the default vent location for a newly created vent. This effected only visualization.
 
-Moved rarely used details of unburned fuel from species to mass spreadsheet and make it only in validation output.
+Added a column to the primary model output spreadsheet (_n.csv) for the expected HRR. This is the HRR as input by the user before it is modified for available oxygen or by sprinkler activation.
+
+Moved rarely used details of unburned fuel from species (_s.csv) to mass (_m.csv) spreadsheet and make it only in validation output.
 
 # Version 7.4.1 (August 7, 2019)
 
