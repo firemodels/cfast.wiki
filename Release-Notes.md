@@ -4,7 +4,9 @@ Added the ability for Smokeview to display the internal temperature of targets (
 
 Corrected an error that could cause CFAST to crash with certain combinations of fire ignitions in a single input file.
 
-Corrected the units for vent opening by temperature or heat flux for ceiling/floor vents and mechanical vents. In NAMELIST input files, input units of C for temperature and kW for heat flux were not being internally converted to K and W respectively.
+Corrected an issue where vents were not opening correctly by temperature or heat flux. Time-based openings were working correctly. Corrected the units for vent opening by temperature or heat flux for ceiling/floor vents and mechanical vents. In NAMELIST input files, input units of C for temperature and kW for heat flux were not being internally converted to K and W respectively.
+
+Corrected cut, copy, and paste in spreadsheet inputs in CEdit.
 
 Corrected units labels in the species spreadsheet where gas species were labeled as molar fraction and should have been molar percent. Data in spreadsheets are correct.
 
