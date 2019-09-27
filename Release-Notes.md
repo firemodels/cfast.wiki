@@ -2,6 +2,8 @@
 
 Added the ability for Smokeview to display the internal temperature of targets (on by default) and compartment surface temperature (off by default).
 
+Added the current vent opening fraction to the printed output for vents.
+
 # Version 7.4.2 (September 25, 2019)
 
 Corrected an error that could cause CFAST to crash with certain combinations of fire ignitions in a single input file.
