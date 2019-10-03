@@ -4,6 +4,8 @@ Added the ability for Smokeview to display the internal temperature of targets (
 
 Added the current vent opening fraction to the printed output for vents.
 
+Corrected an issue in the calculation of target temperature for targets that are located on a compartment surface (i.e., target location in x, y, or z direction is zero or the width, depth, or height of the compartment respectively). Convection calculation for the back surface of the target was incorrectly using the layer temperature rather than the external ambient temperature. With this change, calculated target temperatures can be expected to be lower for highly conductive target materials, particularly near the back surface of the target.
+
 # Version 7.4.2 (September 25, 2019)
 
 Corrected an error that could cause CFAST to crash with certain combinations of fire ignitions in a single input file.
