@@ -1,10 +1,14 @@
-# Version 7.4.3 (TBD)
+# Version 7.4.3 (October 31, 2019)
 
 Added the ability for Smokeview to display the internal temperature of targets (on by default) and compartment surface temperature (off by default).
+
+Added an option in the &DEVC input to specify internal target location as an actual depth from the surface rather than as a fraction of the thickness of the target. This is the default written out by CEdit. Older input files are converted to depth when the file is read.
 
 Added the current vent opening fraction to the printed output for vents. Added an output for targets to indicate whether a target back surface is inside or outside the compartment for calculation of radiation and convection.
 
 Corrected an issue in the calculation of target temperature for targets that are located on a compartment surface (i.e., target location in x, y, or z direction is zero or the width, depth, or height of the compartment respectively). Convection calculation for the back surface of the target was incorrectly using the layer temperature rather than the external ambient temperature. With this change, calculated target temperatures can be expected to be lower for highly conductive target materials, particularly near the back surface of the target.
+
+Fixed an issue where CEdit did not write out the current version number when writing an input file.
 
 # Version 7.4.2 (September 25, 2019)
 
