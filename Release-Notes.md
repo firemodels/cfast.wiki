@@ -1,4 +1,4 @@
-# Version 7.4.3 (October 31, 2019)
+# Version 7.4.3 (TBD)
 
 Added the ability for Smokeview to display the internal temperature of targets (on by default) and compartment surface temperature (off by default).
 
