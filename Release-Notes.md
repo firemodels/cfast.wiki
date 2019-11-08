@@ -10,6 +10,8 @@ Corrected an issue in the calculation of target temperature for targets that are
 
 Fixed an issue where CEdit did not write out the current version number when writing an input file.
 
+Fixed an issue in CEdit where removing a compartment did not work if the compartment had ceiling or floor vents. Fixed an issue in CEdit where adding a target before adding the associated thermal property resulted in an error.
+
 # Version 7.4.2 (September 25, 2019)
 
 Corrected an error that could cause CFAST to crash with certain combinations of fire ignitions in a single input file.
