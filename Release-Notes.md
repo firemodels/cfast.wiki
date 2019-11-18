@@ -1,4 +1,8 @@
-# Version 7.4.3 (TBD)
+# Version 7.4.0 (TBD)
+
+Added the ability for CFAST to automatically add leakage to a compartment with user input of the leakage area for walls and/or floors per the ASHRAE Handbook of Smoke Control Engineering (no leakage by default).
+
+# Version 7.4.3 (November 8, 2019)
 
 Added the ability for Smokeview to display the internal temperature of targets (on by default) and compartment surface temperature (off by default).
 
