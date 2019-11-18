@@ -2,6 +2,12 @@
 
 Added the ability for CFAST to automatically add leakage to a compartment with user input of the leakage area for walls and/or floors per the ASHRAE Handbook of Smoke Control Engineering (no leakage by default).
 
+Fixed issues in CEdit where the code failed when removing a compartment that had vertical heat transfer connections and to eliminate an incorrect error message when creating a target before creating an associated thermal property.
+
+Corrected and issue in CFAST to prevent a divide by zero when calculating solid angles for radiation when the fire is located in the corner of a compartment.
+
+Corrected vent areas sent to Smokeview. Some values were initial values rather than current time values. Fixed an issue where Smokeview did not visualize closed vents for circular ceiling/floor vents.
+
 # Version 7.4.3 (November 8, 2019)
 
 Added the ability for Smokeview to display the internal temperature of targets (on by default) and compartment surface temperature (off by default).
