@@ -1,4 +1,4 @@
-# Version 7.4.0 (TBD)
+# Version 7.5.0 (TBD)
 
 Added the ability for CFAST to automatically add leakage to a compartment with user input of the leakage area for walls and/or floors per the ASHRAE Handbook of Smoke Control Engineering (no leakage by default).
 
