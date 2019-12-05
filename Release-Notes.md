@@ -2,9 +2,11 @@
 
 Added the ability for CFAST to automatically add leakage to a compartment with user input of the leakage area for walls and/or floors per the ASHRAE Handbook of Smoke Control Engineering (no leakage by default).
 
-Added the ability for CFAST to output user-specified summary calculations as a spreadsheet file. This is particularly useful for analysis/comparison of numerous related model runs.
+Added the ability for CFAST to output user-specified summary calculations as a spreadsheet file with &CALC inputs. This is particularly useful for analysis/comparison of numerous related model runs.
 
 Added an OVERWRITE=.FALSE. input to the &MISC input. When present, it prevents CFAST from overwriting an existing calculation.
+
+Corrected an issue where CEdit would incorrectly change the fire time curves when there was more than one fire in a compartment. This was only an issue when a saved file was opened and the selected fire was changed on the Fires tab.
 
 Fixed issues in CEdit where the code failed when removing a compartment that had vertical heat transfer connections and to eliminate an incorrect error message when creating a target before creating an associated thermal property.
 
