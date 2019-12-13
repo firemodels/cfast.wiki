@@ -2,15 +2,17 @@
 
 Added the ability for CFAST to automatically add leakage to a compartment with user input of the leakage area for walls and/or floors per the ASHRAE Handbook of Smoke Control Engineering (no leakage by default).
 
-Added the ability for CFAST to output user-specified summary calculations as a spreadsheet file with &CALC inputs. This is particularly useful for analysis/comparison of numerous related model runs.
+Added the ability for CFAST to output user-specified summary calculations as a spreadsheet file with `&CALC` inputs. This is particularly useful for analysis/comparison of numerous related model runs. Added a `TYPE = _string_` input to the compartment `&COMP` namelist input that allows the user to categorize different compartments for further analysis outside of CFAST. This has no impact on the model calculations.
 
-Added an OVERWRITE=.FALSE. input to the &MISC input. When present, it prevents CFAST from overwriting an existing calculation.
+Added an `OVERWRITE=.FALSE.` input to the `&MISC` input. When present, it prevents CFAST from overwriting an existing calculation.
+
+Corrected an issue in CFAST where wall vent opening and closing would be ignored if the user specified the outside as the first vent connecting a compartment to the outside. This is now flagged by CEdit and CFAST as a fatal error.
 
 Corrected an issue where CEdit would incorrectly change the fire time curves when there was more than one fire in a compartment. This was only an issue when a saved file was opened and the selected fire was changed on the Fires tab.
 
 Fixed issues in CEdit where the code failed when removing a compartment that had vertical heat transfer connections and to eliminate an incorrect error message when creating a target before creating an associated thermal property.
 
-Corrected and issue in CFAST to prevent a divide by zero when calculating solid angles for radiation when the fire is located in the corner of a compartment.
+Corrected an issue in CFAST to prevent a divide by zero when calculating solid angles for radiation when the fire is located in the corner of a compartment.
 
 Corrected vent areas sent to Smokeview. Some values were initial values rather than current time values. Fixed an issue where Smokeview did not visualize closed vents for circular ceiling/floor vents.
 
