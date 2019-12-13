@@ -2,9 +2,9 @@
 
 Added the ability for CFAST to automatically add leakage to a compartment with user input of the leakage area for walls and/or floors per the ASHRAE Handbook of Smoke Control Engineering (no leakage by default).
 
-Added the ability for CFAST to output user-specified summary calculations as a spreadsheet file with `&CALC` inputs. This is particularly useful for analysis/comparison of numerous related model runs. Added a `TYPE = _string_` input to the compartment `&COMP` namelist input that allows the user to categorize different compartments for further analysis outside of CFAST. This has no impact on the model calculations.
+Added the ability for CFAST to output user-specified summary calculations as a spreadsheet file with &CALC inputs. This is particularly useful for analysis/comparison of numerous related model runs. Added a TYPE = _string_ input to the compartment &COMP namelist input that allows the user to categorize different compartments for further analysis outside of CFAST. This has no impact on the model calculations.
 
-Added an `OVERWRITE=.FALSE.` input to the `&MISC` input. When present, it prevents CFAST from overwriting an existing calculation.
+Added an OVERWRITE=.FALSE. input to the &MISC input. When present, it prevents CFAST from overwriting an existing calculation.
 
 Corrected an issue in CFAST where wall vent opening and closing would be ignored if the user specified the outside as the first vent connecting a compartment to the outside. This is now flagged by CEdit and CFAST as a fatal error.
 
