@@ -1,8 +1,18 @@
 # Version 7.5.0 (TBD)
 
+Reorganized and renamed the spreadsheet outputs from CFAST to better group related outputs. Spreadsheets are now organized as
+
+1. **_compartments**: contains layer temperature and height, species concentrations, and fire-related outputs.
+1. **_devices**: contains outputs for targets and detectors (detailed target info with -V option)
+1. **_masses**: contains mass of species in compartment layers and total trace species masses (detailed unburned fuel info with -V flag)
+1. **_vents**: contains vent flows (additional flow details with -V option)
+1. **_walls**: contains compartment surface temperatures (detailed internal temperature profiles with -V option)
+
+Added ID= to all namelist inputs. These are used to provide the newly-reorganized spreadsheet outputs and must be unique throughout an input file. Opening and saving an input file will ensure all ID inputs are present and unique.
+
 Added the ability for CFAST to automatically add leakage to a compartment with user input of the leakage area for walls and/or floors per the ASHRAE Handbook of Smoke Control Engineering (no leakage by default).
 
-Added a GROUP = '_string_' input to the compartment &COMP namelist input that allows the user to categorize different compartments for further analysis outside of CFAST. This has no impact on the model calculations.
+Added a TYPE = '_string_' input to the compartment &COMP namelist input that allows the user to categorize different compartments for further analysis outside of CFAST. This has no impact on the model calculations.
 
 Added an OVERWRITE=.FALSE. input to the &MISC input. When present, it prevents CFAST from overwriting an existing calculation.
 
