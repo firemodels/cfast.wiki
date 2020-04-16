@@ -12,7 +12,7 @@ Added the ability for CFAST to automatically add leakage to a compartment with u
 
 Added ID= to all namelist inputs. These are used to provide the newly-reorganized spreadsheet outputs and must be unique throughout an input file. Opening and saving an input file will ensure all ID inputs are present and unique.
 
-Added a TYPE = '_string_' input to the compartment &COMP namelist input that allows the user to categorize different compartments for further analysis outside of CFAST. This has no impact on the model calculations.
+Added a FYI = '_string_' input to all namelist inputs. This has no impact on the model calculations.
 
 Added an OVERWRITE=.FALSE. input to the &MISC input. When present, it prevents CFAST from overwriting an existing calculation.
 
@@ -24,7 +24,11 @@ Fixed issues in CEdit where the code failed when removing a compartment that had
 
 Corrected an issue in CFAST to prevent a divide by zero when calculating solid angles for radiation when the fire is located in the corner of a compartment.
 
+Corrected an issue where CEdit would incorrectly point targets aimed at the base of the fire to the floor instead.
+
 Corrected vent areas sent to Smokeview. Some values were initial values rather than current time values. Fixed an issue where Smokeview did not visualize closed vents for circular ceiling/floor vents.
+
+Added additional verification and validation tests to the CFAST Validation Guide.
 
 # Version 7.4.3 (November 8, 2019)
 
