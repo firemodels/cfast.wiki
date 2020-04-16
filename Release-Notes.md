@@ -6,7 +6,7 @@ Reorganized and renamed the spreadsheet outputs from CFAST to better group relat
 1. **_devices**: contains outputs for targets and detectors (detailed target info with -V option)
 1. **_masses**: contains mass of species in compartment layers and total trace species masses (detailed unburned fuel info with -V flag)
 1. **_vents**: contains vent flows (additional flow details with -V option)
-1. **_walls**: contains compartment surface temperatures (detailed internal temperature profiles with -V option)
+1. **_walls**: contains compartment surface temperatures
 
 Added the ability for CFAST to automatically add leakage to a compartment with user input of the leakage area for walls and/or floors per the ASHRAE Handbook of Smoke Control Engineering (no leakage by default).
 
