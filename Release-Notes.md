@@ -1,4 +1,4 @@
-# Version 7.5.0 (TBD)
+# Version 7.5.0 (April 16, 2020)
 
 Reorganized and renamed the spreadsheet outputs from CFAST to better group related outputs. Spreadsheets are now organized as
 
