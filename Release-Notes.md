@@ -1,3 +1,7 @@
+# Version 7.5.1 (May 8, 2020)
+
+Fixed an error where target temperatures in the _devices.csv output spreadsheet would only update at the printed output time interval rather than the correct spreadsheet output interval.
+
 # Version 7.5.0 (April 16, 2020)
 
 Reorganized and renamed the spreadsheet outputs from CFAST to better group related outputs. Spreadsheets are now organized as
