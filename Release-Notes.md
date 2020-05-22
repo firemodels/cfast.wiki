@@ -1,3 +1,13 @@
+# Version 7.6 (TBD)
+
+Added the ability to specify compartment surfaces with up to three layers of different materials.ties
+
+Added the ability to specify material thickness for individual surfaces or targets to override default value in thermal properties inputs.
+
+Simplified the input of target normal vectors to allow the user to simply specify where the front face of the target is facing. For example, "CEILING" or "Fire 1". New input is "FRONT_SURFACE_ORIENTATION". Original normal vector input is still available for special cases.
+
+Added additional verification and validation tests to the CFAST Validation Guide.
+
 # Version 7.5.1 (May 8, 2020)
 
 Fixed an error where target temperatures in the _devices.csv output spreadsheet would only update at the printed output time interval rather than the correct spreadsheet output interval.
