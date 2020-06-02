@@ -1,6 +1,6 @@
 # Version 7.6 (TBD)
 
-Added the ability to specify compartment surfaces with up to three layers of different materials.ties
+Added the ability to specify compartment surfaces with up to three layers of different materials.
 
 Added the ability to specify material thickness for individual surfaces or targets to override default value in thermal properties inputs.
 
