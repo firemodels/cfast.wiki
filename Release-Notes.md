@@ -8,6 +8,10 @@ Simplified the input of target normal vectors to allow the user to simply specif
 
 Added additional verification and validation tests to the CFAST Validation Guide.
 
+# Version 7.5.2 (June 9, 2020)
+
+Fixed an issue where the flame height was incorrect in the _compartments.csv spreadsheet file.
+
 # Version 7.5.1 (May 8, 2020)
 
 Fixed an error where target temperatures in the _devices.csv output spreadsheet would only update at the printed output time interval rather than the correct spreadsheet output interval.
