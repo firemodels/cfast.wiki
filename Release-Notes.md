@@ -6,6 +6,8 @@ Added the ability to specify material thickness for individual surfaces or targe
 
 Simplified the input of target normal vectors to allow the user to simply specify where the front face of the target is facing. For example, "CEILING" or "Fire 1". New input is "FRONT_SURFACE_ORIENTATION". Original normal vector input is still available for special cases.
 
+CEdit now has the ability to capture and display any Windows system errors or program crashes when running CFAST and Smokeview from the GUI.
+
 Added additional verification and validation tests to the CFAST Validation Guide.
 
 # Version 7.5.2 (June 9, 2020)
