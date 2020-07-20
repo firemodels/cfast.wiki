@@ -4,7 +4,9 @@ Added the ability to specify compartment surfaces with up to three layers of dif
 
 Added the ability to specify material thickness for individual surfaces or targets to override default value in thermal properties inputs.
 
-Simplified the input of target normal vectors to allow the user to simply specify where the front face of the target is facing. For example, "CEILING" or "Fire 1". New input is "FRONT_SURFACE_ORIENTATION". Original normal vector input is still available for special cases.
+Added the ability to specify front surface temperature of targets for use in verification and validation tests. New input is "SURFACE_TEMPERATURE".
+
+Simplified the input of target normal vectors to allow the user to simply specify where the front face of the target is facing. For example, "CEILING" or "Fire 1". New input is "SURFACE_ORIENTATION". Original normal vector input is still available for special cases.
 
 CEdit now has the ability to capture and display any Windows system errors or program crashes when running CFAST and Smokeview from the GUI.
 
