@@ -16,6 +16,8 @@ CEdit now has the ability to capture and display any Windows system errors or pr
 
 Added additional verification and validation tests to the CFAST Validation Guide.
 
+Corrected an error in verification test VVentTests.in that changed the area in one scenario to be inconsistent with the rest of the input file.
+
 # Version 7.5.2 (June 9, 2020)
 
 Fixed an issue where the flame height was incorrect in the _compartments.csv spreadsheet file.
