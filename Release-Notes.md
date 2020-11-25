@@ -6,7 +6,7 @@ Added the ability to specify material thickness for individual surfaces or targe
 
 Added the ability to specify front surface temperature of targets for use in verification and validation tests. New input is "SURFACE_TEMPERATURE".
 
-Added command line option to limit the spreadsheet output files as desired. Use -s:CDMVW for full output. C=compartments, D=devices, M=masses, V=vents, W=walls. Default is still all five output files.
+Added command line option to limit the spreadsheet output files as desired. Use -o:CDMVW for full output. C=compartments, D=devices, M=masses, V=vents, W=walls. Default is still all five output files.
 
 Simplified the input of target normal vectors to allow the user to simply specify where the front face of the target is facing. For example, "CEILING" or "Fire 1". New input is "SURFACE_ORIENTATION". Original normal vector input is still available for special cases.
 
