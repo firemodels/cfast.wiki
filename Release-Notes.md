@@ -12,9 +12,13 @@ Simplified the input of target normal vectors to allow the user to simply specif
 
 Changed the input for wall vents to be bottom of the vent and height of the vent rather than the older sill and soffit that many found confusing. Older namelist input files are converted automatically.
 
+Changed the initialization of interior wall node locations to not depend on the simulation time. Thermal penetration depth is now taken to be 1/2 the wall slab thickness rather than a calculation that used the simulation time as an input.
+
 CEdit now has the ability to capture and display any Windows system errors or program crashes when running CFAST and Smokeview from the GUI.
 
 Added additional verification and validation tests to the CFAST Validation Guide.
+
+Corrected an error in CEdit where unit conversions were not correct in vent opening specifications if units were not the default S.I. units.
 
 Corrected an error in verification test VVentTests.in that changed the area in one scenario to be inconsistent with the rest of the input file.
 
