@@ -1,3 +1,7 @@
+# Version 7.6.1 (TBD)
+
+Corrected error in CEdit reading and writing &DUMP commands.  These are typically only used for internal V&V runs at this point so most users won't be effected by the error.
+
 # Version 7.6 (February 10, 2021)
 
 Added the ability to specify compartment surfaces with up to three layers of different materials.
