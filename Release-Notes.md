@@ -1,4 +1,4 @@
-# Version 7.6 (TBD)
+# Version 7.6 (February 10, 2021)
 
 Added the ability to specify compartment surfaces with up to three layers of different materials.
 
