@@ -1,1 +1,1 @@
-[Download Count](https://somsubhra.com/github-release-stats/?username=firemodels&repository=cfast)
+[Download Count](https://api.github.com/repos/firemodels/cfast/releases)
