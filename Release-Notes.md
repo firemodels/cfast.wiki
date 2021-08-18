@@ -1,3 +1,9 @@
+# Version 7.7.1 (August 18, 2021)
+
+Corrected an error in CData that was causing spurious error messages with correct input files. Fixed writing of CData fire inputs in CEdit.
+
+Corrected an error in CEdit that prevented selecting only desired spreadsheet output files. Spreadsheet output is now specified using the -o option rather than the -s option.
+
 # Version 7.7.0 (June 25, 2021)
 
 Added a new program, CData, to the installation that supports Monte Carlo analysis with CFAST. CData generates multiple files using user-specified distributions, generates scripts to run the files with CFAST, aggregates specified data into a single csv file, and provides some simple tools to aid in analysis of the data. Volume 5 of the CFAST guide describes CData in detail. At this point, CData input is only supported by entering commands into an existing CFAST base input file with a text editor. Examples are included in the manual and example files folder with the installation.
