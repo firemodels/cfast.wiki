@@ -1,3 +1,7 @@
+# Version 7.7.2 (TBD)
+
+Corrected an error in CEdit writing the &MFIR CData namelist input. 
+
 # Version 7.7.1 (August 18, 2021)
 
 Corrected an error in CData that was causing spurious error messages with correct input files. Fixed writing of CData fire inputs in CEdit.
