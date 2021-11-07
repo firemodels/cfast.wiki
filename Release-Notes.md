@@ -2,6 +2,12 @@
 
 Corrected an error in CEdit writing the &MFIR CData namelist input. 
 
+Corrected an error in CEdit setting options for CFAST execution. Limiting spreadsheet output is set by the -O: option, not the -S: option.
+
+Fixed display display of target orientation for new targets that led to writing incorrect &DEVC lines for some targets. CEdit would flag the error although the input looked correct in the GUI.
+
+Added the ability to vary &INIT namelist variables in CData.
+
 # Version 7.7.1 (August 18, 2021)
 
 Corrected an error in CData that was causing spurious error messages with correct input files. Fixed writing of CData fire inputs in CEdit.
