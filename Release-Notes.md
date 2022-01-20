@@ -1,3 +1,7 @@
+# Version 7.7.3 (TBD)
+
+Corrected an error in CEdit setting default locations for new targets and detectors
+
 # Version 7.7.2 (November 7, 2021)
 
 Corrected an error in CEdit writing the &MFIR CData namelist input. 
