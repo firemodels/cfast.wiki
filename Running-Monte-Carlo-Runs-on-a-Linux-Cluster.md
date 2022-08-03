@@ -1,0 +1,1 @@
+During the process of creating a set of CFAST input files with CData, the program generates a Windows and a Linux batch script to assist in running the multiple simulations. This wiki provides guidance on running the Linux script.  While it is tailored to the NIST Linux cluster, the software requirements and procedure should be similar and adaptable to other systems.
