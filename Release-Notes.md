@@ -1,3 +1,9 @@
+# Version 7.7.4 (January 20, 2023)
+
+Corrected errors in CData setting heat release rate, heat of combustion, target trigger values, scalar inputs for fires
+Added support for setting flow coefficients for natural flow vents (including leakage).
+Improved initialization of external density for compartments above the lowest compartment.
+
 # Version 7.7.3 (May 14, 2022)
 
 Corrected an error in CEdit setting default locations for new targets and detectors.
