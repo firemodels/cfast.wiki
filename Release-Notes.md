@@ -1,13 +1,17 @@
 # Version 7.7.4 (January 20, 2023)
 
-Corrected errors in CData setting heat release rate, heat of combustion, target trigger values, scalar inputs for fires
+Corrected errors in CData setting heat release rate, heat of combustion, target trigger values, scalar inputs for fires.
+
 Added support for setting flow coefficients for natural flow vents (including leakage).
+
 Improved initialization of external density for compartments above the lowest compartment.
 
 # Version 7.7.3 (May 14, 2022)
 
 Corrected an error in CEdit setting default locations for new targets and detectors.
+
 Corrected errors in CData setting fire ignition criterion, setting fire location, and setting device location.
+
 Increased the maximum number of output summary variables in CData from 400 to 1200 by user request.
 
 # Version 7.7.2 (November 7, 2021)
