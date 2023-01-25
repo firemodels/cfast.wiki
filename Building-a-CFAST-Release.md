@@ -21,8 +21,8 @@ In a second folder at the Extras level, an installed smokeview must exists (i.e.
 
 Although the bundling scripts create an official CEdit release, the script depends on an existing CEdit compile via Visual Studio. Thus, the first step to create an install package is to building CEdit from within Visual Studio.  Visual Studio configuration files for CFAST are already in the repo at firemodels/cfast/Utilities/Visual_Studio. Two scripts allow you to place these files in the correct locations for each program (Create_vs_config.bat) or to save your existing set if you need to update the repo with new configuration files (Backup_vs_config.bat).  All of these assume the following Visual Studio related software installed:
 
-    Visual Studio 2015 Community Edition
-    Intel Visual Fortan XE 2017 (though earlier versions should work too)
+    Visual Studio Community Edition
+    Intel OneAPI Fortan (though earlier versions should work too)
     ComponentOne Winforms tools for Visual Studio
     NPLot
 
