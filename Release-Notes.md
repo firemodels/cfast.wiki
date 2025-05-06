@@ -1,3 +1,20 @@
+# Version 7.7.5 (May 6, 2025)
+
+CFAST and CData now only support 64-bit versions.
+
+Corrected CFAST output of vent information, pressure, and positioning passed to Smokeview.
+
+Corrected a CFAST error that caused radiation calculation from lower layer to compartment surfaces to fail when the lower layer was very small.
+
+Corrected errors in CData input for maximum time step input.
+
+Enhanced smoothing routines used in several places to ease solution for the DAE solver.
+
+Added CFAST feature to Smokeview output to support 2-D plots.
+
+Added an optional input to CFAST for maximum iteration count. Previously, this could only be done with a separate .STOP file.
+
+
 # Version 7.7.4 (January 20, 2023)
 
 Corrected errors in CData setting heat release rate, heat of combustion, target trigger values, scalar inputs for fires.
