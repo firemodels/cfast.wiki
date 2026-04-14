@@ -1,4 +1,4 @@
-This wiki describes how to compile the CFAST Validation Guide, which consists of running the CFAST verification and validation cases, plotting the results with Matlab, and compiling the guide with LaTeX. 
+This wiki describes how to compile the CFAST Validation Guide, which consists of running the CFAST verification and validation cases, plotting the results with Python, and compiling the guide with LaTeX. 
 
 ## Required Software
 
@@ -6,11 +6,11 @@ This wiki describes how to compile the CFAST Validation Guide, which consists of
 
   * Git client
   
-  * Matlab
+  * Python
   
   * LaTeX, preferably PDF-LaTeX
 
-Note that you should not need a Fortran or C compiler to perform this task, although for the moment there is a Fortran utility routine that you will need to compile and store on your computer. This routine will eventually be replaced by a Matlab script.
+Note that you should not need a Fortran or C compiler to perform this task.
 
 ## Initial Tasks
 
@@ -18,7 +18,7 @@ The process has a number of prerequisite steps:
 
   * Install CFAST on your computer
 
-  * Fork and clone the CFAST GitHub repository onto your machine 
+  * Fork and clone the CFAST GitHub repository onto your computer
 
 The CFAST executable used for running the validation cases is located in `cfast/Utilities/for_bundle/Bin`. Copy the CFAST executable you want to use to this folder and name it `cfast.exe`. If you do not have a Fortran compiler, you can find `cfast` (linux) or `cfast.exe` (Windows) in the installation folder.
 
@@ -44,20 +44,20 @@ Windows: in the same `Validation` folder, run the batch file `runvv.bat`. This p
 
 Windows: cd to the `Verification` folder and run the batch file `runall.bat`. This runs the verification cases.
 
-## Generate comparative plots using Matlab
+## Generate comparative plots using Python
 
-cd to `cfast/Utilities/Matlab` and run the Matlab scripts called `CFAST_validation_script.m` and then run the script called `CFAST_verification_script.m`. These two scripts create all the plots that are included in the CFAST Validation Guide. If you are not adding cases to the V&V suite, this is all you need to do.
+cd to `cfast/Utilities/Python` and run the Python scripts called `CFAST_validation_script.py` and then run the script called `CFAST_verification_script.py`. These two scripts create all the plots that are included in the CFAST Validation Guide. If you are not adding cases to the V&V suite, this is all you need to do.
 
-If you are adding cases, note that both the validation and verification scripts make use of another Matlab script called `cfast/Utilities/Matlab/scripts/dataplot.m`. This script assumes that there are two comma-delimited spreadsheet files containing columnated data that can be plotted side by side on the same graph. Multiple pairs of columns can be plotted. In `cfast/Utilities/Matlab` there are two files called `CFAST_validation_dataplot_inputs.csv` and `CFAST_verification_dataplot_inputs.csv` which contain all of the information to make the plots you find in the CFAST Validation Guide. The entries in `CFAST_validation_dataplot_inputs.csv` are organized by the type of output quantity. The first rows are for HGL (Hot Gas Layer) temperature. Most compartment fire validation cases include a comparison of HGL temperature and depth. The entries in `CFAST_verification_dataplot_inputs.csv` are simply in alphabetical order.
+If you are adding cases, in `cfast/Utilities/Python` there are two files called `CFAST_validation_dataplot_inputs.csv` and `CFAST_verification_dataplot_inputs.csv` which contain all of the information to make the plots you find in the CFAST Validation Guide. The entries in `CFAST_validation_dataplot_inputs.csv` are organized by the type of output quantity. The first rows are for HGL (Hot Gas Layer) temperature. Most compartment fire validation cases include a comparison of HGL temperature and depth. The entries in `CFAST_verification_dataplot_inputs.csv` are simply in alphabetical order.
 
-A detailed explanation of the columns within the dataplot input file is found in the wiki [Using the Matlab script dataplot.m](https://github.com/firemodels/fds/wiki/Using-the-Matlab-script-dataplot.m)
+A detailed explanation of the columns within the dataplot input file is found in the [wiki](https://github.com/firemodels/fds/wiki/Python-fdsplotlib-dataplot).
 
 ## Compiling the CFAST Validation Guide using PDF-LaTeX
   
 Go to the folder called `cfast/Manuals/Validation_Guide` run `pdflatex` on the file `Validation_Guide.tex`. You can do this at the command prompt or using a LaTeX editor. If you are working from the command prompt, you will probably have to run the sequence of commands to fully compile the document:
 ```
 pdflatex Validation_Guide.tex
-bibtex Validation_Guide
+biber Validation_Guide
 pdflatex Validation_Guide.tex
 pdflatex Validation_Guide.tex
 ```
