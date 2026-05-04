@@ -1,3 +1,24 @@
+# Version 7.7.6 (May 4, 2026)
+
+```
+2026-04-15 2d92a4308 Clean up makefile
+2026-04-14 52ea08840 Remove pp_FIRE and pp_SMOOTH directives
+2026-04-14 ac22851b3 Remove pp_CHECKVENT directive
+2026-02-26 c4fa9c61d Add compiler version output to simulation results
+2025-10-31 4f515c5a6 Use mass fraction not concentration to describe initial O2 values
+2025-10-30 ab13c5395 Add INTERIOR_O2_CONC and EXTERIOR_O2_CONC &INIT namelist keywords for specifying interior and exterior O2 concentrations  (#2216)
+2025-09-03 c5456ac87 Remove double C-K conversion
+2025-06-17 de3213f3b Add some &VENT error checking, add mdot_actual corresponding to qdot_actual
+2025-06-10 e958f61fb Minor edits to fire routine
+2025-06-09 9dbc4b563 Fix typo in a fireptr structure name
+2025-06-09 cdb40acf1 Update fire routine (hidden behind the pp_FIRE directive)
+2025-05-25 090943da3 Correct some spelling errors
+2025-05-25 248d8af93 Add a comment explaining change to upper layer fire flow term
+2025-05-24 5cb85a7c5 Make fire upper layer mdot and qdot terms consistent.  (q_firemass is defined using both burned and unburned mass pyrolisis 
+```
+
+
+
 # Version 7.7.5 (May 6, 2025)
 
 CFAST and CData now only support 64-bit versions.
