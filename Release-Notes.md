@@ -1,4 +1,4 @@
-## Version 8.0.0 (In Development)
+# Version 8.0.0 (In Development)
 
 CFAST 8 is a major modernization release.
 
