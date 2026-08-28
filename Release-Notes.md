@@ -1,3 +1,17 @@
+# Version 7.7.7 (May 28, 2026)
+
+Corrected CEdit output of the `&DIAG` namelist when the default radiation solver is selected.
+
+Corrected fire-schedule times in two DelCo Trainers validation input files.
+
+Corrected several radiation and ventilation verification cases, plots, and associated Validation Guide text.
+
+Expanded the Technical Reference Guide description of how unburned hydrocarbons are represented and subsequently burned when oxygen becomes available.
+
+Updated the CFAST manuals to use BibLaTeX/Biber and added DOI information to the bibliography.
+
+Corrected minor titles and typographical errors in verification and validation files.
+
 # Version 7.7.6 (May 4, 2026)
 
 ```
