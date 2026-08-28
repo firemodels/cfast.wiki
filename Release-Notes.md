@@ -1,3 +1,16 @@
+## Version 8.0.0 (In Development)
+
+CFAST 8 is a major modernization release.
+
+CEdit has been rebuilt as a cross-platform Python/Qt application. The new implementation modernizes the interface, improves input validation and unit handling, preserves unsupported input records, and provides editing interfaces for the principal model inputs.
+
+CData has been separated from CFAST so that the preprocessing and statistical-analysis utility can be distributed and maintained independently of the core fire model.
+
+CFAST input documentation has been reorganized around the namelist records and their parameters, providing clearer definitions of the available keywords and closer alignment among the documentation, model, and CEdit.
+
+Input-file processing has also been modernized with improved error reporting, support for comments, additional runtime and output options, and automated verification of files written by CEdit.
+
+
 # Version 7.7.7 (May 28, 2026)
 
 Corrected CEdit output of the `&DIAG` namelist when the default radiation solver is selected.
