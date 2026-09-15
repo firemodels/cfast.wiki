@@ -10,6 +10,10 @@ CFAST input documentation has been reorganized around the namelist records and t
 
 Input-file processing has also been modernized with improved error reporting, support for comments, additional runtime and output options, and automated verification of files written by CEdit.
 
+Compartment to compartment heat conductive heat transfer or "surface connections" have been removed. 
+
+The namelist group `RAMP`s has been removed.
+
 
 # Version 7.7.7 (May 28, 2026)
 
