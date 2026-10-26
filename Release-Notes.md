@@ -12,8 +12,15 @@ Input-file processing has also been modernized with improved error reporting, su
 
 Compartment to compartment heat conductive heat transfer or "surface connections" have been removed. 
 
+The handling of leakage inputs was changed to be consistent with blower door tests.
+
 The namelist group `RAMP`s has been removed.
 
+## Bug Fixes
+
+* Fixed a bug where the radiation submodel and the entrainment submodel used a different criterion for the minimum allowable layer height. [Issue #2613] [PR #2615](https://github.com/firemodels/cfast/pull/2615)
+
+* Fixed a bug in ddassl resulting from an error in converting a computed goto to an if block. [PR #2615](https://github.com/firemodels/cfast/pull/2615)
 
 # Version 7.7.7 (May 28, 2026)
 
