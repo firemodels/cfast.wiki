@@ -16,6 +16,8 @@ CFAST 8 is a major modernization release.
 
 * The handling of leakage inputs was changed to be consistent with blower door tests.
 
+* The seperate specification of smoldering and flaming extinction coefficients has been removed. There is now only one coefficient used.
+
 The namelist group `RAMP`s has been removed.
 
 ## Bug Fixes
