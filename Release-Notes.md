@@ -18,6 +18,8 @@ CFAST 8 is a major modernization release.
 
 * The seperate specification of smoldering and flaming extinction coefficients has been removed. There is now only one coefficient used.
 
+* Update the corner logic to more completely reflect recent research [Issue #2728] (https://github.com/firemodels/cfast/issues/2728)
+
 The namelist group `RAMP`s has been removed.
 
 ## Bug Fixes
@@ -25,6 +27,12 @@ The namelist group `RAMP`s has been removed.
 * Fixed a bug where the radiation submodel and the entrainment submodel used a different criterion for the minimum allowable layer height. [Issue #2613] [PR #2615](https://github.com/firemodels/cfast/pull/2615)
 
 * Fixed a bug in ddassl resulting from an error in converting a computed goto to an if block. [PR #2615](https://github.com/firemodels/cfast/pull/2615)
+
+* Fixed a bug where the corner effect was not applied to all plume quantities. [Issue #2738](https://github.com/firemodels/cfast/issues/2738) [PR #2745](https://github.com/firemodels/cfast/pull/2745)
+
+* Fixed an issue where the description of the CFAST coordinate system and target orientation in the documentation and in the source did not align. [PR #2745](https://github.com/firemodels/cfast/pull/2745)
+
+* Fixed an issue where the flame height was being computed using different formulas which did not account for the lower layer conditions [Issue #2730](https://github.com/firemodels/cfast/issues/2730)
 
 # Version 7.7.7 (May 28, 2026)
 
