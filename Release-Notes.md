@@ -34,6 +34,8 @@ The namelist group `RAMP`s has been removed.
 
 * Fixed an issue where the flame height was being computed using different formulas which did not account for the lower layer conditions [Issue #2730](https://github.com/firemodels/cfast/issues/2730)
 
+* Fixed a bug where TS species were not being properly tracked. [Issue #2747](https://github.com/firemodels/cfast/issues/2747)[PR #2749](https://github.com/firemodels/cfast/pull/2749)
+
 # Version 7.7.7 (May 28, 2026)
 
 Corrected CEdit output of the `&DIAG` namelist when the default radiation solver is selected.
